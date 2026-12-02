@@ -40,12 +40,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p llama && cd llama
-          gh release download -R ggml-org/llama.cpp --pattern 'llama-*-bin-ubuntu-x64.tar.gz'
-          tar -xzf llama-*-bin-ubuntu-x64.tar.gz
+          # La última publicación a veces todavía no tiene los archivos: se toma la más reciente que sí los tenga.
+          URL=$(gh api 'repos/ggml-org/llama.cpp/releases?per_page=10' \
+            --jq '[.[].assets[] | select(.name | test("^llama-.*-bin-ubuntu-x64\\.(tar\\.gz|zip)$")) | .browser_download_url][0]')
+          echo "Versión: $URL"
+          curl -sSLf -o paquete "$URL"
+          case "$URL" in *.zip) unzip -q paquete ;; *) tar -xzf paquete ;; esac
           SERVER=$(find "$PWD" -name llama-server -type f | head -1)
+          chmod +x "$SERVER"
           echo "SERVER=$SERVER" >> "$GITHUB_ENV"
           echo "LD_LIBRARY_PATH=$(dirname "$SERVER"):$LD_LIBRARY_PATH" >> "$GITHUB_ENV"
-          ls llama-*-bin-ubuntu-x64.tar.gz
+          LD_LIBRARY_PATH=$(dirname "$SERVER") "$SERVER" --version
 
       - name: Datos del modelo
         run: |
