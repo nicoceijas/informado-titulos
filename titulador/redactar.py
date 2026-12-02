@@ -30,7 +30,8 @@ Criterio:
 3. Si alguna nota no tiene nada que ver con el resto, ignorala.
 4. El título dice el hecho central en una oración corta, con verbo, de 5 a 14 palabras. Puede sumar un dato de contexto. Ejemplos de forma: «Murió X a los 90 años», «El Senado aprobó la ley Y», «Rosario declaró la emergencia hídrica por la bajante del Paraná».
 5. Usá solo nombres, cifras y lugares que aparezcan en las notas. No inventes ni opines. Nada de preguntas, signos de exclamación ni frases de enganche.
-6. Si el tema tiene varios hechos encadenados, titulá el que hoy sigue siendo el principal para la mayoría de los diarios.
+6. Si el tema tiene varios hechos encadenados, titulá el que sigue siendo el principal para la mayoría de los diarios.
+7. El título se lee durante días: no uses fechas relativas («hoy», «ayer», «mañana», «anoche», «este lunes», «esta semana»). Si la fecha importa, poné el día y el mes, y si no, nada. Sin punto final.
 
 Respondé solo con el JSON pedido, en español."""
 
@@ -67,6 +68,14 @@ def armar_pedido(prep):
     return "\n".join(partes)
 
 
+def limpiar_titulo(t):
+    """Saca el punto final y los espacios sobrantes (los títulos no llevan punto)."""
+    t = " ".join(t.split())
+    while t.endswith(".") and not t.endswith("..."):
+        t = t[:-1].rstrip()
+    return t
+
+
 def redactar(prep, temperatura=0.2, intentos=2):
     cuerpo = {
         "messages": [
@@ -88,6 +97,7 @@ def redactar(prep, temperatura=0.2, intentos=2):
                 resp = json.load(r)
             texto = resp["choices"][0]["message"]["content"]
             salida = json.loads(texto)
+            salida["titulo"] = limpiar_titulo(salida.get("titulo", ""))
             salida["segundos"] = round(time.time() - t0, 1)
             salida["tokens"] = resp.get("usage", {})
             return salida

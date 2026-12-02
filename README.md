@@ -25,3 +25,5 @@ Para ver qué recibe el modelo sin correrlo:
 pip install -r requirements.txt && python -m spacy download es_core_news_md
 python -m titulador.correr entrada/semana-2026-12-02.json salida.json --solo-preparar
 ```
+
+Resultados por ronda en `resultados/ronda1/` (Qwen 3.5, Gemma 4 y Qwen 3) y `resultados/ronda2/` (Qwen 3.5 y Gemma 4, sin fechas relativas ni punto final).

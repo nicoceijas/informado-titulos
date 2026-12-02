@@ -9,7 +9,10 @@ on:
         default: "entrada/semana-2026-12-02.json"
       modelos:
         description: "Modelos a probar (ids de modelos.json, en formato JSON)"
-        default: '["qwen3.5-4b", "gemma-4-e4b", "qwen3-4b"]'
+        default: '["qwen3.5-4b", "gemma-4-e4b"]'
+      ronda:
+        description: "Carpeta de resultados (resultados/<ronda>)"
+        default: "ronda2"
       sumar_corrida:
         description: "Opcional: número de una corrida anterior cuyos resultados se suman a la tabla"
         default: ""
@@ -118,13 +121,13 @@ jobs:
           github-token: ${{ github.token }}
       - name: Armar la tabla
         run: |
-          mkdir -p resultados
-          cp salida/*.json resultados/ 2>/dev/null || true
-          python -m titulador.comparar "${{ inputs.entrada }}" resultados
+          mkdir -p "resultados/${{ inputs.ronda }}"
+          cp salida/*.json "resultados/${{ inputs.ronda }}/" 2>/dev/null || true
+          python -m titulador.comparar "${{ inputs.entrada }}" "resultados/${{ inputs.ronda }}"
       - name: Guardar resultados en el repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add resultados
-          git commit -m "Resultados de la prueba de títulos (${{ inputs.entrada }})" || exit 0
+          git commit -m "Resultados de la prueba de títulos: ${{ inputs.ronda }} (${{ inputs.entrada }})" || exit 0
           git pull --rebase && git push

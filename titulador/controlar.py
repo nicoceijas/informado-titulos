@@ -4,6 +4,11 @@ import unicodedata
 
 PALABRA = re.compile(r"[\wÁÉÍÓÚÜÑáéíóúüñ$%.,'-]+")
 CIFRA = re.compile(r"\d[\d.,]*")
+RELATIVA = re.compile(
+    r"\b(hoy|ayer|mañana|anoche|anteayer|pasado mañana|"
+    r"(este|esta|el próximo|la próxima) (lunes|martes|miércoles|jueves|viernes|sábado|domingo|semana|mes|fin de semana))\b",
+    re.IGNORECASE,
+)
 
 
 def _norm(s):
@@ -20,6 +25,9 @@ def controlar(titulo, texto_notas):
     palabras = titulo.split()
     if not 4 <= len(palabras) <= 18:
         motivos.append(f"largo: {len(palabras)} palabras")
+    rel = RELATIVA.search(titulo)
+    if rel:
+        motivos.append(f"fecha relativa: {rel.group(0)}")
     if "?" in titulo or "!" in titulo:
         motivos.append("pregunta o exclamación")
     for i, w in enumerate(palabras):
