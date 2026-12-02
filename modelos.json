@@ -1,5 +1,14 @@
 {
-  "qwen3.5-4b": {"repo": "bartowski/Qwen_Qwen3.5-4B-GGUF", "patron": "*Q4_K_M.gguf", "nombre": "Qwen 3.5 · 4B"},
-  "gemma-4-e4b": {"repo": "ggml-org/gemma-4-E4B-it-GGUF", "patron": "*Q4_K_M.gguf", "nombre": "Gemma 4 · E4B"},
-  "qwen3-4b": {"repo": "Qwen/Qwen3-4B-GGUF", "patron": "*Q4_K_M.gguf", "nombre": "Qwen 3 · 4B"}
+ "qwen3.5-4b": {
+  "repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+  "nombre": "Qwen 3.5 · 4B"
+ },
+ "gemma-4-e4b": {
+  "repo": "ggml-org/gemma-4-E4B-it-GGUF",
+  "nombre": "Gemma 4 · E4B"
+ },
+ "qwen3-4b": {
+  "repo": "Qwen/Qwen3-4B-GGUF",
+  "nombre": "Qwen 3 · 4B"
+ }
 }

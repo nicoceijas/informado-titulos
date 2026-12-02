@@ -52,23 +52,18 @@ jobs:
           echo "LD_LIBRARY_PATH=$(dirname "$SERVER"):$LD_LIBRARY_PATH" >> "$GITHUB_ENV"
           LD_LIBRARY_PATH=$(dirname "$SERVER") "$SERVER" --version
 
-      - name: Datos del modelo
-        run: |
-          echo "REPO=$(jq -r --arg m '${{ matrix.modelo }}' '.[$m].repo' modelos.json)" >> "$GITHUB_ENV"
-          echo "PATRON=$(jq -r --arg m '${{ matrix.modelo }}' '.[$m].patron' modelos.json)" >> "$GITHUB_ENV"
-
       - name: Caché del modelo
         uses: actions/cache@v4
         with:
           path: modelos/${{ matrix.modelo }}
-          key: modelo-${{ matrix.modelo }}-${{ hashFiles('modelos.json') }}
+          key: modelo-${{ matrix.modelo }}-v1
 
       - name: Bajar el modelo de Hugging Face (si no está en la caché)
         run: |
-          if ! find modelos/${{ matrix.modelo }} -name '*.gguf' 2>/dev/null | grep -q .; then
-            hf download "$REPO" --include "$PATRON" --local-dir modelos/${{ matrix.modelo }}
+          MODELO=$(find modelos/${{ matrix.modelo }} -name '*.gguf' ! -name 'mmproj*' 2>/dev/null | head -1)
+          if [ -z "$MODELO" ]; then
+            MODELO=$(python -m titulador.bajar_modelo "${{ matrix.modelo }}" "modelos/${{ matrix.modelo }}")
           fi
-          MODELO=$(find modelos/${{ matrix.modelo }} -name '*.gguf' ! -name 'mmproj*' | head -1)
           echo "MODELO=$MODELO" >> "$GITHUB_ENV"
           ls -la "$MODELO"
 
