@@ -10,9 +10,13 @@ on:
       modelos:
         description: "Modelos a probar (ids de modelos.json, en formato JSON)"
         default: '["qwen3.5-4b", "gemma-4-e4b", "qwen3-4b"]'
+      sumar_corrida:
+        description: "Opcional: número de una corrida anterior cuyos resultados se suman a la tabla"
+        default: ""
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   titular:
@@ -104,6 +108,14 @@ jobs:
           pattern: resultado-*
           path: salida
           merge-multiple: true
+      - uses: actions/download-artifact@v4
+        if: inputs.sumar_corrida != ''
+        with:
+          pattern: resultado-*
+          path: salida
+          merge-multiple: true
+          run-id: ${{ inputs.sumar_corrida }}
+          github-token: ${{ github.token }}
       - name: Armar la tabla
         run: |
           mkdir -p resultados
@@ -115,4 +127,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add resultados
           git commit -m "Resultados de la prueba de títulos (${{ inputs.entrada }})" || exit 0
-          git push
+          git pull --rebase && git push
