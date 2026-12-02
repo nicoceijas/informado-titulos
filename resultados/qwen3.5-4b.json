@@ -1,0 +1,772 @@
+{
+ "modelo": "qwen3.5-4b",
+ "entrada": "entrada/semana-2026-12-02.json",
+ "segundos_total": 1776,
+ "resultados": [
+  {
+   "id": "a856f28b7d",
+   "seccion": "internacionales",
+   "titulo_actual": "España, Núñez Feijóo y elecciones",
+   "n_notas": 55,
+   "n_diarios": 9,
+   "hecho_central": "El Partido Popular de Alberto Núñez Feijóo ganó las elecciones en España y gobernará con Vox.",
+   "contexto": [
+    "Elecciones anticipadas en España",
+    "Participación récord",
+    "Mayoría absoluta en el Congreso"
+   ],
+   "derivados": [
+    "Sánchez advirtió sobre un retroceso si el PP y Vox ganan",
+    "Ada Colau se alineó con Sánchez para enfrentar a Feijóo y Abascal",
+    "El debate presidencial incluyó referencias a Javier Milei y Trump",
+    "La economía argentina se mencionó en el debate de España sobre la motosierra y a"
+   ],
+   "titulo": "El Partido Popular de Alberto Núñez Feijóo ganó las elecciones en España y gobernará con Vox.",
+   "segundos": 97.2,
+   "tokens": {
+    "completion_tokens": 191,
+    "prompt_tokens": 1423,
+    "total_tokens": 1614,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Partido Popular de Alberto Núñez Feijóo ganó las elecciones en España y gobernará con Vox."
+  },
+  {
+   "id": "d676dfe36b",
+   "seccion": "politica",
+   "titulo_actual": "Tribunal, Malvinas y explotación petrolera",
+   "n_notas": 39,
+   "n_diarios": 8,
+   "hecho_central": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas.",
+   "contexto": [
+    "Hamburgo",
+    "Reino Unido",
+    "Argentina"
+   ],
+   "derivados": [
+    "El Gobierno celebró el reconocimiento de la disputa de soberanía con el Reino UK",
+    "El Reino Unido dijo que Argentina fracasó en su reclamo y pidió terminar con las",
+    "Santilli dijo que el Gobierno tiene los votos para aprobar la suspensión de las",
+    "El Reino Unido incorporó las amenazas argentinas por Malvinas en su agenda de"
+   ],
+   "titulo": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas.",
+   "segundos": 87.4,
+   "tokens": {
+    "completion_tokens": 183,
+    "prompt_tokens": 1443,
+    "total_tokens": 1626,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas."
+  },
+  {
+   "id": "67e48024d4",
+   "seccion": "economia",
+   "titulo_actual": "LNG, Tel Aviv y vuelo directo",
+   "n_notas": 37,
+   "n_diarios": 7,
+   "hecho_central": "YPF, ENI y XRG firmaron el acuerdo de Argentina LNG por US$50.750 millones",
+   "contexto": [
+    "Argentina",
+    "Israel",
+    "Tel Aviv"
+   ],
+   "derivados": [
+    "El Al inauguró la ruta aérea directa entre Buenos Aires y Tel Aviv",
+    "Horacio Marín comparó la exportación de gas con los valores de Kuwait"
+   ],
+   "titulo": "YPF, ENI y XRG firmaron el acuerdo de Argentina LNG por US$50.750 millones",
+   "segundos": 69.8,
+   "tokens": {
+    "completion_tokens": 127,
+    "prompt_tokens": 1428,
+    "total_tokens": 1555,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "YPF, ENI y XRG firmaron el acuerdo de Argentina LNG por US$50.750 millones"
+  },
+  {
+   "id": "c1e48e90de",
+   "seccion": "politica",
+   "titulo_actual": "Sesiones extraordinarias, Congreso y Presupuesto",
+   "n_notas": 20,
+   "n_diarios": 8,
+   "hecho_central": "El Gobierno convocó sesiones extraordinarias en el Congreso para diciembre.",
+   "contexto": [
+    "temario incluye Presupuesto, PASO, Ley Malvinas, Super RIGI y Presupuesto 2027",
+    "decreto firmado por Javier Milei",
+    "sesiones hasta el 31 de diciembre"
+   ],
+   "derivados": [
+    "reforma electoral",
+    "Ley complementaria de Ludopatía",
+    "biocombustibles",
+    "pliegos judiciales"
+   ],
+   "titulo": "El Gobierno convocó sesiones extraordinarias en el Congreso para diciembre.",
+   "segundos": 69.9,
+   "tokens": {
+    "completion_tokens": 133,
+    "prompt_tokens": 1365,
+    "total_tokens": 1498,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Gobierno convocó sesiones extraordinarias en el Congreso para diciembre."
+  },
+  {
+   "id": "1183bc6ded",
+   "seccion": "politica",
+   "titulo_actual": "Mauricio Macri, Patricia Bullrich y documental",
+   "n_notas": 28,
+   "n_diarios": 7,
+   "hecho_central": "Mauricio Macri presentó su documental en La Rural con Patricia Bullrich y Karina Milei.",
+   "contexto": [
+    "La Rural",
+    "2026-11-27",
+    "2026-12-02"
+   ],
+   "derivados": [
+    "gestión",
+    "presidencia",
+    "Rosada",
+    "Cambiemos"
+   ],
+   "titulo": "Mauricio Macri presentó su documental en La Rural con Patricia Bullrich y Karina Milei.",
+   "segundos": 70.7,
+   "tokens": {
+    "completion_tokens": 140,
+    "prompt_tokens": 1378,
+    "total_tokens": 1518,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "Mauricio Macri presentó su documental en La Rural con Patricia Bullrich y Karina Milei."
+  },
+  {
+   "id": "58445d80f8",
+   "seccion": "economia",
+   "titulo_actual": "Warren Buffett, imperio y fortuna",
+   "n_notas": 35,
+   "n_diarios": 8,
+   "hecho_central": "Murió Warren Buffett a los 96 años tras seis décadas en el mando de Berkshire Hathaway.",
+   "contexto": [
+    "US$157.500 millones",
+    "US$160.000 millones",
+    "99%"
+   ],
+   "derivados": [
+    "Oráculo de Omaha",
+    "Wall Street",
+    "Bill Gates",
+    "Barack Obama"
+   ],
+   "titulo": "Murió Warren Buffett a los 96 años tras seis décadas en el mando de Berkshire Hathaway.",
+   "segundos": 73.2,
+   "tokens": {
+    "completion_tokens": 144,
+    "prompt_tokens": 1403,
+    "total_tokens": 1547,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "Murió Warren Buffett a los 96 años tras seis décadas en el mando de Berkshire Hathaway."
+  },
+  {
+   "id": "00a20f9f46",
+   "seccion": "politica",
+   "titulo_actual": "Malvinas, espacio aéreo y Chile",
+   "n_notas": 22,
+   "n_diarios": 8,
+   "hecho_central": "El Gobierno argentino denunciará penalmente un vuelo no autorizado a las Malvinas desde Punta Arenas.",
+   "contexto": [
+    "Operación aérea sin aviso previo ni plan de vuelo",
+    "Pérdida de contacto con el radar nacional",
+    "Denuncia presentada por la Oficina del Presidente"
+   ],
+   "derivados": [
+    "Chile abrió una investigación por el vuelo no autorizado",
+    "La Cancillería chilena negó la violación del espacio aéreo argentino",
+    "El ministro de Defensa de Chile aseguró que el vuelo no pasó por aguas argentina",
+    "Milei maquilla su inacción por Malvinas con una denuncia por un vuelo desde el A"
+   ],
+   "titulo": "El Gobierno argentino denunciará penalmente un vuelo no autorizado a las Malvinas desde Punta Arenas.",
+   "segundos": 93.3,
+   "tokens": {
+    "completion_tokens": 203,
+    "prompt_tokens": 1438,
+    "total_tokens": 1641,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Gobierno argentino denunciará penalmente un vuelo no autorizado a las Malvinas desde Punta Arenas."
+  },
+  {
+   "id": "96dbbac24e",
+   "seccion": "internacionales",
+   "titulo_actual": "Eisenkot, Netanyahu e Israel",
+   "n_notas": 14,
+   "n_diarios": 7,
+   "hecho_central": "Fracasaron las negociaciones entre Netanyahu y Eisenkot para formar gobierno de unidad en Israel.",
+   "contexto": [
+    "Gadi Eisenkot tiene hasta el 6 de diciembre para reunir una mayoría parlamentary",
+    "Eisenkot alcanzó un acuerdo preliminar con la izquierda",
+    "La izquierda rechaza cualquier alianza con el Likud"
+   ],
+   "derivados": [
+    "Netanyahu propone un sistema de rotación en el poder",
+    "Eisenkot opta por avanzar en una coalición opositora",
+    "La incertidumbre política se mantiene",
+    "Eisenkot logra avances para formar un gobierno de coalición en Israel"
+   ],
+   "titulo": "Fracasaron las negociaciones entre Netanyahu y Eisenkot para formar gobierno de unidad en Israel",
+   "segundos": 81.2,
+   "tokens": {
+    "completion_tokens": 193,
+    "prompt_tokens": 1142,
+    "total_tokens": 1335,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "Fracasaron las negociaciones entre Netanyahu y Eisenkot para formar gobierno de unidad en Israel"
+  },
+  {
+   "id": "95b9f67c34",
+   "seccion": "economia",
+   "titulo_actual": "Fondo, FAL y laboral",
+   "n_notas": 17,
+   "n_diarios": 8,
+   "hecho_central": "El Fondo de Asistencia Laboral entró en vigencia hoy para financiar indemnizaciones.",
+   "contexto": [
+    "5,8 millones de empleados",
+    "1% de aportes para grandes empresas",
+    "2,5% de aportes para pymes"
+   ],
+   "derivados": [
+    "CNV habilitó 167 productos de inversión",
+    "Milei reduce recursos que financian las jubilaciones",
+    "Más de 500.000 empresas invierten en el mercado",
+    "Competencia por captar los aportes de las empresas"
+   ],
+   "titulo": "El Fondo de Asistencia Laboral entró en vigencia hoy para financiar indemnizaciones.",
+   "segundos": 83.1,
+   "tokens": {
+    "completion_tokens": 177,
+    "prompt_tokens": 1382,
+    "total_tokens": 1559,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Fondo de Asistencia Laboral entró en vigencia hoy para financiar indemnizaciones."
+  },
+  {
+   "id": "615be84ae0",
+   "seccion": "politica",
+   "titulo_actual": "Senado, PASO y reforma electoral",
+   "n_notas": 22,
+   "n_diarios": 8,
+   "hecho_central": "El Senado aprobó la suspensión de las PASO en 2027",
+   "contexto": [
+    "Senado",
+    "2027",
+    "reforma electoral"
+   ],
+   "derivados": [
+    "Ley de Ludopatía",
+    "Ficha Limpia",
+    "Javier Milei",
+    "Boleta Única de Papel"
+   ],
+   "titulo": "El Senado aprobó la suspensión de las PASO en 2027",
+   "segundos": 60.2,
+   "tokens": {
+    "completion_tokens": 108,
+    "prompt_tokens": 1332,
+    "total_tokens": 1440,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Senado aprobó la suspensión de las PASO en 2027"
+  },
+  {
+   "id": "6d61531d24",
+   "seccion": "politica",
+   "titulo_actual": "Pablo Quirno, Pichetto y peor canciller",
+   "n_notas": 14,
+   "n_diarios": 7,
+   "hecho_central": "Pichetto pidió interpelar a Quirno por la crisis con Brasil",
+   "contexto": [
+    "Brasil",
+    "Lula da Silva",
+    "Diputados"
+   ],
+   "derivados": [
+    "Quirno contestó a Pichetto en Diputados",
+    "Diplomáticos le piden a Quirno que se disculpe con Brasil",
+    "Excancilleres le exigieron a Quirno que se disculpe con Lula",
+    "Schiaretti criticó a Quirno por las elecciones en Brasil"
+   ],
+   "titulo": "Pichetto pidió interpelar a Quirno por la crisis con Brasil",
+   "segundos": 78.5,
+   "tokens": {
+    "completion_tokens": 169,
+    "prompt_tokens": 1287,
+    "total_tokens": 1456,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "Pichetto pidió interpelar a Quirno por la crisis con Brasil"
+  },
+  {
+   "id": "7dfd752fe9",
+   "seccion": "economia",
+   "titulo_actual": "ANSES, aguinaldo y aumento",
+   "n_notas": 38,
+   "n_diarios": 7,
+   "hecho_central": "ANSES oficializó los montos de las asignaciones y jubilaciones para diciembre 2026.",
+   "contexto": [
+    "Resolución 328/2026",
+    "diciembre 2026",
+    "1,5% y 3,6% de incremento salarial"
+   ],
+   "derivados": [
+    "fechas de cobro según DNI",
+    "bono previsional",
+    "aguinaldo 2026",
+    "fecha límite pago aguinaldo"
+   ],
+   "titulo": "ANSES oficializó los montos de las asignaciones y jubilaciones para diciembre 2026.",
+   "segundos": 80.8,
+   "tokens": {
+    "completion_tokens": 167,
+    "prompt_tokens": 1379,
+    "total_tokens": 1546,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "ANSES oficializó los montos de las asignaciones y jubilaciones para diciembre 2026."
+  },
+  {
+   "id": "f9b9b22f4a",
+   "seccion": "futbol",
+   "titulo_actual": "Torneo Clausura, Rosario Central y Boca",
+   "n_notas": 22,
+   "n_diarios": 8,
+   "hecho_central": "La Liga Profesional confirmó los días, horarios y árbitros de las semifinales del Torneo Clausura.",
+   "contexto": [
+    "River Plate",
+    "Independiente",
+    "Rosario Central (Rosario Central), Boca Juniors (Boca), Gimnasia La Plata (Gimnà"
+   ],
+   "derivados": [
+    "confirmar",
+    "jugar",
+    "semifinales",
+    "Clausura 2026"
+   ],
+   "titulo": "La Liga Profesional confirmó los días, horarios y árbitros de las semifinales del Torneo Clausura.",
+   "segundos": 68.9,
+   "tokens": {
+    "completion_tokens": 133,
+    "prompt_tokens": 1342,
+    "total_tokens": 1475,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "La Liga Profesional confirmó los días, horarios y árbitros de las semifinales del Torneo Clausura."
+  },
+  {
+   "id": "4d9f5d42c2",
+   "seccion": "politica",
+   "titulo_actual": "Nadie, segunda Ronda y atrás",
+   "n_notas": 8,
+   "n_diarios": 6,
+   "hecho_central": "El Gobierno realizará la segunda Ronda de Negocios del RIGI con 2.800 proveedores.",
+   "contexto": [
+    "Hipódromo de San Isidro",
+    "2027",
+    "56 empresas del sector energético"
+   ],
+   "derivados": [
+    "Milei aseguró que los argentinos no van a volver para atrás",
+    "La broma cómplice de Milei con Toto Caputo antes de hablar",
+    "El mensaje electoral de Javier Milei para 2027"
+   ],
+   "titulo": "El Gobierno realizará la segunda Ronda de Negocios del RIGI con 2.800 proveedores.",
+   "segundos": 68.3,
+   "tokens": {
+    "completion_tokens": 170,
+    "prompt_tokens": 956,
+    "total_tokens": 1126,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Gobierno realizará la segunda Ronda de Negocios del RIGI con 2.800 proveedores."
+  },
+  {
+   "id": "6e5c5b0e83",
+   "seccion": "ciudad",
+   "titulo_actual": "AMBA, Meteorológico Nacional y tiempo",
+   "n_notas": 20,
+   "n_diarios": 6,
+   "hecho_central": "El Servicio Meteorológico Nacional pronosticó lluvias y tormentas en el AMBA tras un frente frío.",
+   "contexto": [
+    "Área Metropolitana de Buenos Aires",
+    "Ciudad de Buenos Aires",
+    "Conurbano Buenos Aires"
+   ],
+   "derivados": [
+    "Cortes de luz",
+    "Río de la Plata",
+    "crecida",
+    "ráfagas de viento"
+   ],
+   "titulo": "El Servicio Meteorológico Nacional pronosticó lluvias y tormentas en el AMBA tras un frente frío.",
+   "segundos": 73.1,
+   "tokens": {
+    "completion_tokens": 141,
+    "prompt_tokens": 1397,
+    "total_tokens": 1538,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Servicio Meteorológico Nacional pronosticó lluvias y tormentas en el AMBA tras un frente frío."
+  },
+  {
+   "id": "1e458f8b94",
+   "seccion": "futbol",
+   "titulo_actual": "Platense, Boca y Santiago",
+   "n_notas": 34,
+   "n_diarios": 7,
+   "hecho_central": "Boca y Platense se enfrentarán en la final de la Copa Argentina en Santiago del Estero.",
+   "contexto": [
+    "Estadio Madre de Ciudades",
+    "2026-12-01",
+    "32 futbolistas del Xeneize"
+   ],
+   "derivados": [
+    "Arruabarrena quiere el triplete con Boca",
+    "Platense busca hacer historia ante Boca",
+    "Locura en Santiago del Estero: recibimiento de hinchas",
+    "Boca y Platense ya están en la Libertadores 2027: por qué la Copa Argentina no定义"
+   ],
+   "titulo": "Boca y Platense se enfrentarán en la final de la Copa Argentina en Santiago del Estero.",
+   "segundos": 86.3,
+   "tokens": {
+    "completion_tokens": 188,
+    "prompt_tokens": 1297,
+    "total_tokens": 1485,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "Boca y Platense se enfrentarán en la final de la Copa Argentina en Santiago del Estero."
+  },
+  {
+   "id": "9591389145",
+   "seccion": "economia",
+   "titulo_actual": "BID, paciencia y financiamiento",
+   "n_notas": 11,
+   "n_diarios": 6,
+   "hecho_central": "El Gobierno acordó con el BID financiamiento de USD 6.000 millones para 2027.",
+   "contexto": [
+    "USD 6.000 millones",
+    "2027",
+    "Javier Milei"
+   ],
+   "derivados": [
+    "Luis Caputo",
+    "Ilan Goldfajn",
+    "paciencia",
+    "persistencia"
+   ],
+   "titulo": "El Gobierno acordó con el BID financiamiento de USD 6.000 millones para 2027.",
+   "segundos": 61.7,
+   "tokens": {
+    "completion_tokens": 127,
+    "prompt_tokens": 1141,
+    "total_tokens": 1268,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Gobierno acordó con el BID financiamiento de USD 6.000 millones para 2027."
+  },
+  {
+   "id": "36fe713851",
+   "seccion": "futbol",
+   "titulo_actual": "Barros Schelotto, Vélez y Racing",
+   "n_notas": 19,
+   "n_diarios": 6,
+   "hecho_central": "Independiente venció a Vélez en los penales y avanzó a las semifinales del Torneo Clausura",
+   "contexto": [
+    "Independiente",
+    "Vélez",
+    "Torneo Clausura"
+   ],
+   "derivados": [
+    "Guillermo Barros Schelotto habló sobre su futuro como técnico de Vélez tras la",
+    "Guillermo Barros Schelotto dejó de ser el entrenador de Vélez tras la",
+    "Racing acelera por Guillermo Barros Schelotto y ya hubo un primer contacto",
+    "Guillermo Barros Schelotto renunció en Vélez, Racing lo tiene en la mira y"
+   ],
+   "titulo": "Independiente venció a Vélez en los penales y avanzó a las semifinales del Torneo Clausura",
+   "segundos": 86.9,
+   "tokens": {
+    "completion_tokens": 193,
+    "prompt_tokens": 1280,
+    "total_tokens": 1473,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "Independiente venció a Vélez en los penales y avanzó a las semifinales del Torneo Clausura"
+  },
+  {
+   "id": "1c82800685",
+   "seccion": "internacionales",
+   "titulo_actual": "Kim Jong, Jinping y China",
+   "n_notas": 16,
+   "n_diarios": 5,
+   "hecho_central": "Kim Jong-un viajó a China para reunirse con Xi Jinping por segunda vez este año.",
+   "contexto": [
+    "China",
+    "Xi Jinping",
+    "segunda vez este año"
+   ],
+   "derivados": [
+    "prometió construir más armas nucleares",
+    "recibió al dictador norcoreano con un banquete",
+    "aseguró que estrechar lazos con China es su primera tarea estratégica",
+    "destacaron los avances del diálogo entre China y Corea del Norte"
+   ],
+   "titulo": "Kim Jong-un viajó a China para reunirse con Xi Jinping por segunda vez este año.",
+   "segundos": 76.8,
+   "tokens": {
+    "completion_tokens": 161,
+    "prompt_tokens": 1332,
+    "total_tokens": 1493,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "Kim Jong-un viajó a China para reunirse con Xi Jinping por segunda vez este año."
+  },
+  {
+   "id": "a0ecb4f776",
+   "seccion": "economia",
+   "titulo_actual": "Mercado Pago, banco digital y licencia",
+   "n_notas": 11,
+   "n_diarios": 6,
+   "hecho_central": "Mercado Pago obtuvo la licencia del BCRA para operar como banco digital.",
+   "contexto": [
+    "pago de sueldos y jubilaciones",
+    "marca Mercado Banco",
+    "arrancará en 9 o 12 meses"
+   ],
+   "derivados": [
+    "qué deben saber los usuarios",
+    "cuatro claves para entender su estrategia",
+    "qué cambia para los usuarios",
+    "posibilidad de plazo fijo"
+   ],
+   "titulo": "Mercado Pago obtuvo la licencia del BCRA para operar como banco digital.",
+   "segundos": 55.7,
+   "tokens": {
+    "completion_tokens": 121,
+    "prompt_tokens": 1001,
+    "total_tokens": 1122,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "Mercado Pago obtuvo la licencia del BCRA para operar como banco digital."
+  },
+  {
+   "id": "0215f1c822",
+   "seccion": "internacionales",
+   "titulo_actual": "Congreso, Jensen Huang y Nvidia",
+   "n_notas": 11,
+   "n_diarios": 6,
+   "hecho_central": "El CEO de Nvidia admitió el desvío de chips hacia China al ser indagado en el Congreso de Estados Unidos.",
+   "contexto": [
+    "Caso Nvidia",
+    "Jensen Huang",
+    "China"
+   ],
+   "derivados": [
+    "Jensen Huang enfrenta al Congreso en medio de las sospechas de espionaje chino y",
+    "El CEO de Nvidia declara ante el Congreso de Estados Unidos por los chips",
+    "Caso Nvidia: Jensen Huang afirma que no le dio información sensible a una pres",
+    "Caso Nvidia: Jensen Huang responde en el Congreso por el escándalo de espionaje"
+   ],
+   "titulo": "El CEO de Nvidia admitió el desvío de chips hacia China al ser indagado en el Congreso de Estados Unidos.",
+   "segundos": 78.2,
+   "tokens": {
+    "completion_tokens": 189,
+    "prompt_tokens": 1035,
+    "total_tokens": 1224,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": false,
+   "control_motivos": [
+    "largo: 20 palabras"
+   ],
+   "titulo_final": "Congreso, Jensen Huang y Nvidia"
+  },
+  {
+   "id": "dd8b1d31cd",
+   "seccion": "internacionales",
+   "titulo_actual": "Cisjordania, colonos israelíes e iglesias cristianas",
+   "n_notas": 8,
+   "n_diarios": 5,
+   "hecho_central": "El Papa León XIV condenó los ataques de colonos israelíes a iglesias en Cisjordania.",
+   "contexto": [
+    "Cisjordania",
+    "Taybeh",
+    "Aboud"
+   ],
+   "derivados": [
+    "Racistas y anticristianos",
+    "León XIV",
+    "colonos israelíes",
+    "iglesias cristianas"
+   ],
+   "titulo": "El Papa León XIV condenó los ataques de colonos israelíes a iglesias en Cisjordania.",
+   "segundos": 61.7,
+   "tokens": {
+    "completion_tokens": 137,
+    "prompt_tokens": 965,
+    "total_tokens": 1102,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El Papa León XIV condenó los ataques de colonos israelíes a iglesias en Cisjordania."
+  },
+  {
+   "id": "f0939346fc",
+   "seccion": "ciudad",
+   "titulo_actual": "Premetro, tren Mitre y línea",
+   "n_notas": 5,
+   "n_diarios": 4,
+   "hecho_central": "La línea D del subte y el Premetro normalizaron sus servicios tras problemas técnicos.",
+   "contexto": [
+    "Línea D del subterráneo",
+    "Premetro",
+    "Emova"
+   ],
+   "derivados": [
+    "Qué alternativas hay para viajar",
+    "El tren Mitre volverá a estar cerrado el fin de semana largo",
+    "No funcionará ninguno de sus ramales"
+   ],
+   "titulo": "La línea D del subte y el Premetro normalizaron sus servicios.",
+   "segundos": 56.8,
+   "tokens": {
+    "completion_tokens": 139,
+    "prompt_tokens": 805,
+    "total_tokens": 944,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "La línea D del subte y el Premetro normalizaron sus servicios."
+  },
+  {
+   "id": "64cbf4c087",
+   "seccion": "futbol",
+   "titulo_actual": "Paredes, Abrazos y Plata",
+   "n_notas": 12,
+   "n_diarios": 2,
+   "hecho_central": "El equipo de La Plata recibió a Paredes con abrazos y silencio.",
+   "contexto": [
+    "La Plata",
+    "Paredes"
+   ],
+   "derivados": [
+    "Todos quieren una foto con Paredes",
+    "¡Todos los mini hinchas quieren la firma de Paredes!",
+    "Si se puede…",
+    "Un abrazo con Paredes"
+   ],
+   "titulo": "El equipo de La Plata recibió a Paredes con abrazos y silencio.",
+   "segundos": 49.4,
+   "tokens": {
+    "completion_tokens": 124,
+    "prompt_tokens": 742,
+    "total_tokens": 866,
+    "prompt_tokens_details": {
+     "cached_tokens": 337
+    }
+   },
+   "control_ok": true,
+   "control_motivos": [],
+   "titulo_final": "El equipo de La Plata recibió a Paredes con abrazos y silencio."
+  }
+ ]
+}
