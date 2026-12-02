@@ -1,0 +1,118 @@
+name: Prueba de títulos
+
+# Se dispara a mano. Cada modelo corre en su propia máquina, en paralelo.
+on:
+  workflow_dispatch:
+    inputs:
+      entrada:
+        description: "Archivo de entrada (temas congelados)"
+        default: "entrada/semana-2026-12-02.json"
+      modelos:
+        description: "Modelos a probar (ids de modelos.json, en formato JSON)"
+        default: '["qwen3.5-4b", "gemma-4-e4b", "qwen3-4b"]'
+
+permissions:
+  contents: write
+
+jobs:
+  titular:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        modelo: ${{ fromJSON(inputs.modelos) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar spaCy y su paquete de español
+        run: |
+          pip install -r requirements.txt
+          python -m spacy download es_core_news_md
+
+      - name: Bajar llama.cpp (versión compilada oficial)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p llama && cd llama
+          gh release download -R ggml-org/llama.cpp --pattern 'llama-*-bin-ubuntu-x64.tar.gz'
+          tar -xzf llama-*-bin-ubuntu-x64.tar.gz
+          SERVER=$(find "$PWD" -name llama-server -type f | head -1)
+          echo "SERVER=$SERVER" >> "$GITHUB_ENV"
+          echo "LD_LIBRARY_PATH=$(dirname "$SERVER"):$LD_LIBRARY_PATH" >> "$GITHUB_ENV"
+          ls llama-*-bin-ubuntu-x64.tar.gz
+
+      - name: Datos del modelo
+        run: |
+          echo "REPO=$(jq -r --arg m '${{ matrix.modelo }}' '.[$m].repo' modelos.json)" >> "$GITHUB_ENV"
+          echo "PATRON=$(jq -r --arg m '${{ matrix.modelo }}' '.[$m].patron' modelos.json)" >> "$GITHUB_ENV"
+
+      - name: Caché del modelo
+        uses: actions/cache@v4
+        with:
+          path: modelos/${{ matrix.modelo }}
+          key: modelo-${{ matrix.modelo }}-${{ hashFiles('modelos.json') }}
+
+      - name: Bajar el modelo de Hugging Face (si no está en la caché)
+        run: |
+          if ! find modelos/${{ matrix.modelo }} -name '*.gguf' 2>/dev/null | grep -q .; then
+            hf download "$REPO" --include "$PATRON" --local-dir modelos/${{ matrix.modelo }}
+          fi
+          MODELO=$(find modelos/${{ matrix.modelo }} -name '*.gguf' ! -name 'mmproj*' | head -1)
+          echo "MODELO=$MODELO" >> "$GITHUB_ENV"
+          ls -la "$MODELO"
+
+      - name: Encender el modelo
+        run: |
+          nproc; free -g
+          nohup "$SERVER" -m "$MODELO" -c 4096 -t "$(nproc)" --reasoning off --port 8080 > servidor.log 2>&1 &
+          for i in $(seq 1 120); do
+            if curl -sf http://127.0.0.1:8080/health > /dev/null; then echo "listo en ${i}x5 s"; exit 0; fi
+            sleep 5
+          done
+          tail -50 servidor.log; exit 1
+
+      - name: Titular
+        run: |
+          mkdir -p salida
+          python -m titulador.correr "${{ inputs.entrada }}" "salida/${{ matrix.modelo }}.json" --modelo "${{ matrix.modelo }}"
+
+      - name: Registro del servidor (si falló)
+        if: failure()
+        run: tail -80 servidor.log || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resultado-${{ matrix.modelo }}
+          path: salida/
+          if-no-files-found: ignore
+
+  comparar:
+    needs: titular
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: resultado-*
+          path: salida
+          merge-multiple: true
+      - name: Armar la tabla
+        run: |
+          mkdir -p resultados
+          cp salida/*.json resultados/ 2>/dev/null || true
+          python -m titulador.comparar "${{ inputs.entrada }}" resultados
+      - name: Guardar resultados en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultados
+          git commit -m "Resultados de la prueba de títulos (${{ inputs.entrada }})" || exit 0
+          git push

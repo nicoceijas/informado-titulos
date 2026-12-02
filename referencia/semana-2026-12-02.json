@@ -1,0 +1,29 @@
+{
+ "nota": "Títulos de referencia escritos a mano (Claude, 2/12/2026) leyendo los titulares y bajadas de cada tema. Solo usan datos que están en las notas. Sirven de patrón para comparar, no son la verdad.",
+ "titulos": [
+  {"id": "a856f28b7d", "hecho_central": "El PP de Núñez Feijóo ganó las elecciones en España", "titulo": "El PP de Núñez Feijóo ganó las elecciones en España y negocia gobernar con Vox"},
+  {"id": "d676dfe36b", "hecho_central": "El Tribunal del Mar rechazó el pedido argentino contra la explotación petrolera en Malvinas", "titulo": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas"},
+  {"id": "67e48024d4", "hecho_central": "Se firmó Argentina LNG entre YPF, Eni y XRG", "titulo": "Se firmó Argentina LNG, la mayor inversión privada de la historia del país", "observacion": "El tema mezcla dos hechos: Argentina LNG y el primer vuelo directo de El Al entre Tel Aviv y Buenos Aires."},
+  {"id": "c1e48e90de", "hecho_central": "El Gobierno convocó a sesiones extraordinarias", "titulo": "El Gobierno convocó a sesiones extraordinarias con el Presupuesto, las PASO y la ley Malvinas"},
+  {"id": "1183bc6ded", "hecho_central": "Macri presentó su documental con Bullrich y Karina Milei como invitadas", "titulo": "Macri presentó su documental en La Rural junto a Bullrich y Karina Milei"},
+  {"id": "58445d80f8", "hecho_central": "Murió Warren Buffett", "titulo": "Murió Warren Buffett a los 96 años", "observacion": "Se coló una nota ajena sobre Tom Jones."},
+  {"id": "00a20f9f46", "hecho_central": "El Gobierno denunció un vuelo no autorizado entre Punta Arenas y Malvinas", "titulo": "El Gobierno denunció un vuelo no autorizado entre Punta Arenas y Malvinas"},
+  {"id": "96dbbac24e", "hecho_central": "Netanyahu y Eisenkot negocian un gobierno de unidad en Israel", "titulo": "Netanyahu y Eisenkot no logran acordar un gobierno de unidad en Israel"},
+  {"id": "95b9f67c34", "hecho_central": "Entró en vigencia el Fondo de Asistencia Laboral", "titulo": "Entró en vigencia el FAL, el fondo para pagar indemnizaciones de la reforma laboral"},
+  {"id": "615be84ae0", "hecho_central": "El Senado aprobó la suspensión de las PASO", "titulo": "El Senado aprobó la suspensión de las PASO en 2027 y la ley de Ludopatía"},
+  {"id": "6d61531d24", "hecho_central": "Pichetto pidió interpelar al canciller Quirno", "titulo": "Pichetto pidió interpelar a Quirno por la tensión diplomática con Brasil"},
+  {"id": "7dfd752fe9", "hecho_central": "ANSES confirmó los montos de diciembre", "titulo": "ANSES confirmó los montos de diciembre con aumento, bono y aguinaldo"},
+  {"id": "f9b9b22f4a", "hecho_central": "Quedaron definidas las semifinales del Torneo Clausura", "titulo": "Quedaron definidas las semifinales del Clausura: River-Independiente y Rosario Central-Boca"},
+  {"id": "4d9f5d42c2", "hecho_central": "Segunda Ronda de Negocios del RIGI, con discurso de Milei", "titulo": "Milei y Caputo reunieron a 2.800 proveedores en la segunda Ronda de Negocios del RIGI"},
+  {"id": "6e5c5b0e83", "hecho_central": "Un frente frío trajo tormentas y baja de temperatura al AMBA", "titulo": "Un frente frío trajo tormentas y una baja brusca de temperatura al AMBA"},
+  {"id": "1e458f8b94", "hecho_central": "Boca y Platense juegan la final de la Copa Argentina", "titulo": "Boca y Platense juegan la final de la Copa Argentina en Santiago del Estero"},
+  {"id": "9591389145", "hecho_central": "El BID anunció financiamiento para la Argentina en 2027", "titulo": "El BID anunció un financiamiento de US$6.000 millones para la Argentina en 2027"},
+  {"id": "36fe713851", "hecho_central": "Independiente eliminó a Vélez y Barros Schelotto puso en duda su continuidad", "titulo": "Independiente eliminó a Vélez y Barros Schelotto puso en duda su continuidad"},
+  {"id": "1c82800685", "hecho_central": "Kim Jong-un viajó a China y se reunió con Xi Jinping", "titulo": "Kim Jong-un viajó a China y se reunió con Xi Jinping", "observacion": "Las primeras notas (26/11) son de otro hecho: la promesa de más armas nucleares."},
+  {"id": "a0ecb4f776", "hecho_central": "Mercado Pago obtuvo la licencia bancaria del BCRA", "titulo": "Mercado Pago obtuvo la licencia del BCRA para operar como banco digital"},
+  {"id": "0215f1c822", "hecho_central": "El CEO de Nvidia declaró ante el Congreso de Estados Unidos", "titulo": "El CEO de Nvidia declaró ante el Congreso de Estados Unidos por el caso de espionaje chino"},
+  {"id": "dd8b1d31cd", "hecho_central": "Colonos israelíes atacaron iglesias cristianas en Cisjordania", "titulo": "Colonos israelíes atacaron iglesias en Cisjordania y León XIV condenó los ataques"},
+  {"id": "f0939346fc", "hecho_central": "La línea D y el Premetro quedaron sin servicio por problemas técnicos", "titulo": "La línea D y el Premetro se interrumpieron por problemas técnicos", "observacion": "Mezcla otro aviso: el cierre del Mitre el fin de semana largo."},
+  {"id": "64cbf4c087", "hecho_central": "Sin hecho claro: notas de color de un solo diario", "titulo": "Paredes y la previa de la Copa Argentina", "observacion": "Tema flojo: títulos de color sin información. Lo honesto sería no proponer título."}
+ ]
+}
