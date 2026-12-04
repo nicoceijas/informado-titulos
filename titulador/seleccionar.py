@@ -26,9 +26,36 @@ def es_tapa(n):
     return bool(n.get("edicion_impresa")) or (pos is not None and pos <= 3)
 
 
+def historia_para_titular(h, temas):
+    """Una historia de actual.json con sus notas (solo lo que Informado ya guarda), ordenadas por fecha."""
+    notas, vistas = [], set()
+    for tid in h["temas"]:
+        for n in temas.get(tid, {}).get("notas", []):
+            if n["id"] in vistas:
+                continue
+            vistas.add(n["id"])
+            notas.append({
+                "id": n["id"],
+                "diario": n["diario"],
+                "titulo": n["titulo"],
+                "bajada": (n.get("bajada") or "")[:300],
+                "fecha": n["fecha"],
+                "tapa": es_tapa(n),
+            })
+    notas.sort(key=lambda n: n["fecha"])
+    return {
+        "id": h["id"],
+        "seccion": h["seccion"],
+        "titulo_actual": h["titulo"],
+        "ultimo": h["ultimo"],
+        "n_notas": len(notas),
+        "n_diarios": len({n["diario"] for n in notas}),
+        "notas": notas,
+    }
+
+
 def armar(actual, maximo=30, min_notas=5):
     historias = {h["id"]: h for h in actual["historias"]}
-    temas = {t["id"]: t for t in actual["temas"]}
 
     elegidas = list(actual["semana"]["propuestos"])
     resto = [historias[i] for i in actual["hoy"]["temas"] if i in historias and i not in elegidas]
@@ -37,33 +64,8 @@ def armar(actual, maximo=30, min_notas=5):
     elegidas += [h["id"] for h in resto]
     elegidas = elegidas[:maximo]
 
-    salida = []
-    for hid in elegidas:
-        h = historias[hid]
-        notas, vistas = [], set()
-        for tid in h["temas"]:
-            for n in temas.get(tid, {}).get("notas", []):
-                if n["id"] in vistas:
-                    continue
-                vistas.add(n["id"])
-                notas.append({
-                    "id": n["id"],
-                    "diario": n["diario"],
-                    "titulo": n["titulo"],
-                    "bajada": (n.get("bajada") or "")[:300],
-                    "fecha": n["fecha"],
-                    "tapa": es_tapa(n),
-                })
-        notas.sort(key=lambda n: n["fecha"])
-        salida.append({
-            "id": hid,
-            "seccion": h["seccion"],
-            "titulo_actual": h["titulo"],
-            "ultimo": h["ultimo"],
-            "n_notas": len(notas),
-            "n_diarios": len({n["diario"] for n in notas}),
-            "notas": notas,
-        })
+    temas = {t["id"]: t for t in actual["temas"]}
+    salida = [historia_para_titular(historias[hid], temas) for hid in elegidas]
     return {"generado": actual["generado"], "historias": salida}
 
 

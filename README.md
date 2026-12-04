@@ -2,7 +2,15 @@
 
 Titulador de temas para [Informado](https://github.com/nicoceijas/informado). Lee los temas que arma Informado y propone un título que diga el hecho central, en lugar de los rótulos de tres palabras («Warren Buffett, imperio y fortuna» → «Murió Warren Buffett a los 96 años»).
 
-Es un proyecto aparte: no toca Informado. Por ahora es una **prueba** para comparar títulos.
+Es un proyecto aparte: no toca Informado. **Desde el 4/12 está en producción** (aprobado por Nico): sus títulos se ven en la app.
+
+## En producción (4/12)
+
+- `.github/workflows/titular.yml` («Titular (producción)»): lo lanza `informado-procesamiento` apenas publica los temas; de respaldo, revisa cada 30 minutos. Si no hay nada para titular, termina en segundos.
+- `titulador/produccion.py`: titula las historias que se ven en la app (Semana, sus «afuera» y Hoy), por orden de importancia y con un tope de 100 minutos por vuelta. **Un título no se rehace mientras no cambien las notas** (huella de los ids de las notas, aunque la historia cambie de id).
+- Publica `titulos.json` en la rama `publicado`; «Publicar» de Informado lo copia a la app. Si el control descarta un título o todavía no se generó, la app muestra el rótulo automático.
+- `registro/AAAA-MM-DD.jsonl`: cada título generado, con el rótulo automático, el título propuesto, el resultado del control y el tiempo. Sirve para medir cómo anda.
+- Modelo: Qwen 3.5 · 4B (elegido por Nico el 2/12).
 
 ## Cómo funciona
 

@@ -1,0 +1,122 @@
+name: Titular (producción)
+
+# Pone título a las historias que se ven en Informado (aprobado por Nico el 4/12). Lee el actual.json
+# que publica informado-procesamiento, titula con Qwen 3.5 lo que cambió (titulador/produccion.py) y
+# publica titulos.json en la rama `publicado` de este repositorio. «Publicar» de Informado lo copia a
+# la app. Cada título generado queda en registro/AAAA-MM-DD.jsonl, con el rótulo automático al lado.
+#
+# Lo lanza informado-procesamiento apenas publica los temas (clave INFORMADO_AVISOS). De respaldo,
+# mira cada 30 minutos si hay temas nuevos o títulos pendientes. Si no hay nada que hacer, termina en
+# segundos sin bajar el modelo.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17,47 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: titular
+  cancel-in-progress: false
+
+jobs:
+  titular:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      MODELO_ID: qwen3.5-4b
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Traer los temas y los títulos anteriores
+        run: |
+          git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-procesamiento /tmp/proc
+          git fetch -q origin publicado 2>/dev/null && git show origin/publicado:titulos.json > /tmp/titulos_anterior.json || echo "todavía no hay títulos publicados"
+
+      - name: ¿Hay algo para titular?
+        run: python3 -m titulador.produccion /tmp/proc/actual.json /tmp/salida --anterior /tmp/titulos_anterior.json --plan
+
+      - uses: actions/setup-python@v5
+        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar spaCy y su paquete de español
+        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0'
+        run: |
+          pip install -r requirements.txt
+          python -m spacy download es_core_news_md
+
+      - name: Bajar llama.cpp (versión compilada oficial)
+        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p llama && cd llama
+          URL=$(gh api 'repos/ggml-org/llama.cpp/releases?per_page=10' \
+            --jq '[.[].assets[] | select(.name | test("^llama-.*-bin-ubuntu-x64\\.(tar\\.gz|zip)$")) | .browser_download_url][0]')
+          echo "Versión: $URL"
+          curl -sSLf -o paquete "$URL"
+          case "$URL" in *.zip) unzip -q paquete ;; *) tar -xzf paquete ;; esac
+          SERVER=$(find "$PWD" -name llama-server -type f | head -1)
+          chmod +x "$SERVER"
+          echo "SERVER=$SERVER" >> "$GITHUB_ENV"
+          echo "LD_LIBRARY_PATH=$(dirname "$SERVER"):$LD_LIBRARY_PATH" >> "$GITHUB_ENV"
+
+      - name: Caché del modelo
+        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0'
+        uses: actions/cache@v4
+        with:
+          path: modelos/${{ env.MODELO_ID }}
+          key: modelo-${{ env.MODELO_ID }}-v1
+
+      - name: Bajar el modelo y encenderlo
+        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0'
+        run: |
+          MODELO=$(find modelos/$MODELO_ID -name '*.gguf' ! -name 'mmproj*' 2>/dev/null | head -1)
+          [ -n "$MODELO" ] || MODELO=$(python -m titulador.bajar_modelo "$MODELO_ID" "modelos/$MODELO_ID")
+          nohup "$SERVER" -m "$MODELO" -c 4096 -t "$(nproc)" --reasoning off --port 8080 > servidor.log 2>&1 &
+          for i in $(seq 1 120); do
+            if curl -sf http://127.0.0.1:8080/health > /dev/null; then echo "listo en ${i}x5 s"; exit 0; fi
+            sleep 5
+          done
+          tail -50 servidor.log; exit 1
+
+      - name: Titular
+        if: env.SIN_CAMBIOS != 'si'
+        run: |
+          # Tope de 100 minutos por vuelta: lo que no entra queda pendiente para la siguiente.
+          python3 -m titulador.produccion /tmp/proc/actual.json salida --anterior /tmp/titulos_anterior.json \
+            --minutos 100 --modelo "$MODELO_ID" --registro registro
+
+      - name: Registro del servidor (si falló)
+        if: failure()
+        run: tail -80 servidor.log || true
+
+      - name: Publicar titulos.json en la rama «publicado» y guardar el registro
+        if: env.SIN_CAMBIOS != 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ( cd salida && git init -q -b publicado && git add titulos.json \
+            && git commit -q -m "Títulos de los temas de $(python3 -c 'import json;print(json.load(open("titulos.json"))["temas_de"])')" \
+            && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" publicado )
+          if [ -d registro ] && [ -n "$(git status --porcelain registro)" ]; then
+            git add registro
+            git commit -q -m "Registro de títulos: $(date -u +%FT%RZ)"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
+
+      - name: Avisar a Informado que hay títulos nuevos
+        if: env.SIN_CAMBIOS != 'si'
+        continue-on-error: true   # sin clave, «Publicar» los encuentra en su revisión cada 30 minutos
+        env:
+          GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Falta la clave INFORMADO_AVISOS en este repositorio: queda el respaldo cada 30 minutos de «Publicar»."; exit 0; fi
+          gh workflow run publicar.yml --repo nicoceijas/informado --ref main && echo "Aviso enviado a Informado." \
+            || echo "::warning::No se pudo avisar a Informado (¿la clave no incluye informado o venció?). Queda el respaldo cada 30 minutos."
