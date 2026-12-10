@@ -8,6 +8,13 @@ name: Titular (producción)
 # Lo lanza informado-procesamiento apenas publica los temas (clave INFORMADO_AVISOS). De respaldo,
 # mira cada 30 minutos si hay temas nuevos o títulos pendientes. Si no hay nada que hacer, termina en
 # segundos sin bajar el modelo.
+#
+# Dónde corre el modelo (10/12, pedido de Nico):
+# - Cloudflare Workers AI, si están los secretos CLOUDFLARE_ACCOUNT_ID y CLOUDFLARE_API_TOKEN. El modelo
+#   sale de la variable TITULADOR_MODELO_CF (por defecto, Gemma 4 26B). No baja nada: cada título tarda
+#   segundos. Cupo gratis: 10.000 neuronas por día; si se agota, lo que falta queda pendiente.
+# - En esta máquina, con Qwen 3.5 4B (llama.cpp), si faltan esos secretos o si la variable
+#   TITULADOR_PROVEEDOR vale «local». Volver atrás es poner esa variable en «local».
 on:
   workflow_dispatch:
   schedule:
@@ -25,9 +32,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
-      MODELO_ID: qwen3.5-4b
+      MODELO_LOCAL: qwen3.5-4b   # MODELO_ID lo fija el paso «¿Dónde corre el modelo?»
+      CF_MODELO: ${{ vars.TITULADOR_MODELO_CF || '@cf/google/gemma-4-26b-a4b-it' }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: ¿Dónde corre el modelo?
+        env:
+          CF_CUENTA: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_CLAVE: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          FORZAR: ${{ vars.TITULADOR_PROVEEDOR }}
+        run: |
+          if [ "$FORZAR" != "local" ] && [ -n "$CF_CUENTA" ] && [ -n "$CF_CLAVE" ]; then
+            echo "PROVEEDOR=cloudflare" >> "$GITHUB_ENV"
+            echo "MODELO_ID=${CF_MODELO##*/} (cloudflare)" >> "$GITHUB_ENV"
+            echo "Modelo: $CF_MODELO en Cloudflare Workers AI."
+          else
+            echo "PROVEEDOR=local" >> "$GITHUB_ENV"
+            echo "MODELO_ID=$MODELO_LOCAL" >> "$GITHUB_ENV"
+            echo "Modelo: $MODELO_LOCAL en esta máquina."
+          fi
 
       - name: Traer los temas y los títulos anteriores
         run: |
@@ -50,7 +74,7 @@ jobs:
           python -m spacy download es_core_news_md
 
       - name: Bajar llama.cpp (versión compilada oficial)
-        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0'
+        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0' && env.PROVEEDOR == 'local'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -66,14 +90,14 @@ jobs:
           echo "LD_LIBRARY_PATH=$(dirname "$SERVER"):$LD_LIBRARY_PATH" >> "$GITHUB_ENV"
 
       - name: Caché del modelo
-        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0'
+        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0' && env.PROVEEDOR == 'local'
         uses: actions/cache@v4
         with:
           path: modelos/${{ env.MODELO_ID }}
           key: modelo-${{ env.MODELO_ID }}-v1
 
       - name: Bajar el modelo y encenderlo
-        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0'
+        if: env.SIN_CAMBIOS != 'si' && env.PENDIENTES != '0' && env.PROVEEDOR == 'local'
         run: |
           MODELO=$(find modelos/$MODELO_ID -name '*.gguf' ! -name 'mmproj*' 2>/dev/null | head -1)
           [ -n "$MODELO" ] || MODELO=$(python -m titulador.bajar_modelo "$MODELO_ID" "modelos/$MODELO_ID")
@@ -86,13 +110,16 @@ jobs:
 
       - name: Titular
         if: env.SIN_CAMBIOS != 'si'
+        env:
+          CF_CUENTA: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_CLAVE: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
           # Tope de 100 minutos por vuelta: lo que no entra queda pendiente para la siguiente.
           python3 -m titulador.produccion /tmp/proc/actual.json salida --anterior /tmp/titulos_anterior.json \
             --minutos 100 --modelo "$MODELO_ID" --registro registro
 
       - name: Registro del servidor (si falló)
-        if: failure()
+        if: failure() && env.PROVEEDOR == 'local'
         run: tail -80 servidor.log || true
 
       - name: Publicar titulos.json en la rama «publicado» y guardar el registro
