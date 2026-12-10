@@ -80,7 +80,7 @@ def titular_una(hist, modelo):
     r = redactar(prep)
     ahora = datetime.now(timezone.utc).isoformat(timespec="seconds")
     if "titulo" not in r:
-        return None, {"error": r.get("error", "sin respuesta")}
+        return None, {"error": r.get("error", "sin respuesta"), "cortar": bool(r.get("cortar"))}
     ok, motivos = controlar(r["titulo"], prep["texto_completo"])
     return {
         "titulo": r["titulo"] if ok else None,
@@ -137,6 +137,9 @@ def main():
         if err:
             errores.append({"id": hid, **err})
             print(f"[{k + 1}/{len(pendientes)}] error · {hist['titulo_actual']} · {err['error'][:120]}", flush=True)
+            if err.get("cortar"):  # cupo del día agotado: lo que falta queda pendiente para la vuelta siguiente
+                print("Se corta la vuelta: el proveedor no acepta más pedidos por ahora.", flush=True)
+                break
             continue
         previo = titulos.get(hid)
         historial = []

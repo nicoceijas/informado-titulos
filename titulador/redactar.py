@@ -1,15 +1,26 @@
 """Capa 2: el modelo decide el hecho central y titula.
 
-Le habla a un llama-server local (llama.cpp) por su API compatible con OpenAI.
-La respuesta está forzada a un JSON con cuatro campos, en este orden, para que
-el modelo primero discrimine y recién después titule:
+Le habla al modelo por la API compatible con OpenAI, en uno de dos lugares:
+- local: un llama-server (llama.cpp) en la misma máquina, con Qwen 3.5 4B;
+- cloudflare (10/12, pedido de Nico): Workers AI, si el workflow pone PROVEEDOR=cloudflare
+  y pasa CF_CUENTA, CF_CLAVE y CF_MODELO.
+La respuesta es un JSON con cuatro campos, en este orden, para que el modelo primero
+discrimine y recién después titule:
   hecho_central → contexto → derivados → titulo
+En local el formato está forzado por el servidor; en Cloudflare se pide en el texto y se
+revisa al leerlo (si no es un JSON válido, se reintenta una vez).
 """
 import json
+import os
 import time
+import urllib.error
 import urllib.request
 
 SERVIDOR = "http://127.0.0.1:8080/v1/chat/completions"
+MODELO_CF = "@cf/google/gemma-4-26b-a4b-it"
+URL_CF = "https://api.cloudflare.com/client/v4/accounts/{cuenta}/ai/v1/chat/completions"
+FORMATO = ('Respondé con un solo objeto JSON, sin texto antes ni después, con esta forma exacta: '
+           '{"hecho_central": "...", "contexto": ["..."], "derivados": ["..."], "titulo": "..."}')
 
 ESQUEMA = {
     "type": "object",
@@ -76,31 +87,73 @@ def limpiar_titulo(t):
     return t
 
 
-def redactar(prep, temperatura=0.2, intentos=2):
-    cuerpo = {
+def destino(entorno=None):
+    """Adónde se manda el pedido: (url, encabezados, nombre del modelo o None si es el local)."""
+    entorno = os.environ if entorno is None else entorno
+    encabezados = {"Content-Type": "application/json"}
+    if entorno.get("PROVEEDOR") == "cloudflare":
+        encabezados["Authorization"] = f"Bearer {entorno['CF_CLAVE']}"
+        return URL_CF.format(cuenta=entorno["CF_CUENTA"]), encabezados, entorno.get("CF_MODELO") or MODELO_CF
+    return SERVIDOR, encabezados, None
+
+
+def armar_cuerpo(prep, temperatura, modelo):
+    pedido = armar_pedido(prep)
+    if modelo is None:  # local: el servidor fuerza el formato (sin cambios desde el 4/12)
+        return {
+            "messages": [
+                {"role": "system", "content": SISTEMA},
+                {"role": "user", "content": pedido},
+            ],
+            "temperature": temperatura,
+            "max_tokens": 400,
+            "response_format": {"type": "json_schema", "json_schema": {"name": "titulo", "schema": ESQUEMA}},
+            "chat_template_kwargs": {"enable_thinking": False},
+        }
+    return {  # Cloudflare: el formato se pide en el texto
+        "model": modelo,
         "messages": [
             {"role": "system", "content": SISTEMA},
-            {"role": "user", "content": armar_pedido(prep)},
+            {"role": "user", "content": f"{pedido}\n\n{FORMATO}"},
         ],
         "temperature": temperatura,
         "max_tokens": 400,
-        "response_format": {"type": "json_schema", "json_schema": {"name": "titulo", "schema": ESQUEMA}},
-        "chat_template_kwargs": {"enable_thinking": False},
     }
-    datos = json.dumps(cuerpo).encode()
+
+
+def extraer_json(texto):
+    """Lee el objeto JSON de la respuesta aunque venga entre ``` o con texto alrededor."""
+    t = (texto or "").strip()
+    i, j = t.find("{"), t.rfind("}")
+    if i < 0 or j < i:
+        raise ValueError(f"la respuesta no trae un JSON: {t[:120]!r}")
+    salida = json.loads(t[i:j + 1])
+    if not isinstance(salida, dict) or not isinstance(salida.get("titulo"), str):
+        raise ValueError("el JSON no trae «titulo»")
+    return salida
+
+
+def redactar(prep, temperatura=0.2, intentos=2):
+    url, encabezados, modelo = destino()
+    datos = json.dumps(armar_cuerpo(prep, temperatura, modelo)).encode()
     ultimo_error = None
     for _ in range(intentos):
         t0 = time.time()
         try:
-            req = urllib.request.Request(SERVIDOR, data=datos, headers={"Content-Type": "application/json"})
+            req = urllib.request.Request(url, data=datos, headers=encabezados)
             with urllib.request.urlopen(req, timeout=900) as r:
                 resp = json.load(r)
-            texto = resp["choices"][0]["message"]["content"]
-            salida = json.loads(texto)
+            salida = extraer_json(resp["choices"][0]["message"]["content"])
             salida["titulo"] = limpiar_titulo(salida.get("titulo", ""))
             salida["segundos"] = round(time.time() - t0, 1)
             salida["tokens"] = resp.get("usage", {})
             return salida
+        except urllib.error.HTTPError as e:
+            cuerpo = e.read().decode(errors="replace")[:300]
+            # 429: se terminó el cupo del día o hay demasiados pedidos. No tiene sentido seguir en esta vuelta.
+            if e.code == 429:
+                return {"error": f"HTTP 429: {cuerpo}", "cortar": True}
+            ultimo_error = f"HTTP {e.code}: {cuerpo}"
         except Exception as e:  # noqa: BLE001 - se registra y se reintenta una vez
             ultimo_error = repr(e)
     return {"error": ultimo_error}
