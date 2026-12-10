@@ -4,6 +4,8 @@ Le habla al modelo por la API compatible con OpenAI, en uno de dos lugares:
 - local: un llama-server (llama.cpp) en la misma máquina, con Qwen 3.5 4B;
 - cloudflare (10/12, pedido de Nico): Workers AI, si el workflow pone PROVEEDOR=cloudflare
   y pasa CF_CUENTA, CF_CLAVE y CF_MODELO.
+- google (10/12, solo para la evaluación): el mismo Gemma 4 en Google AI Studio, si el workflow
+  pone PROVEEDOR=google y pasa GEMINI_API_KEY (y opcionalmente GEMINI_MODELO).
 La respuesta es un JSON con cuatro campos, en este orden, para que el modelo primero
 discrimine y recién después titule:
   hecho_central → contexto → derivados → titulo
@@ -19,6 +21,8 @@ import urllib.request
 SERVIDOR = "http://127.0.0.1:8080/v1/chat/completions"
 MODELO_CF = "@cf/google/gemma-4-26b-a4b-it"
 URL_CF = "https://api.cloudflare.com/client/v4/accounts/{cuenta}/ai/v1/chat/completions"
+URL_GOOGLE = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+MODELO_GOOGLE = "gemma-4-26b-a4b-it"
 FORMATO = ('Respondé con un solo objeto JSON, sin texto antes ni después, con esta forma exacta: '
            '{"hecho_central": "...", "contexto": ["..."], "derivados": ["..."], "titulo": "..."}')
 
@@ -94,15 +98,20 @@ def destino(entorno=None):
     if entorno.get("PROVEEDOR") == "cloudflare":
         encabezados["Authorization"] = f"Bearer {entorno['CF_CLAVE']}"
         return URL_CF.format(cuenta=entorno["CF_CUENTA"]), encabezados, entorno.get("CF_MODELO") or MODELO_CF
+    if entorno.get("PROVEEDOR") == "google":
+        encabezados["Authorization"] = f"Bearer {entorno['GEMINI_API_KEY']}"
+        return URL_GOOGLE, encabezados, entorno.get("GEMINI_MODELO") or MODELO_GOOGLE
     return SERVIDOR, encabezados, None
 
 
-def armar_cuerpo(prep, temperatura, modelo):
+def armar_cuerpo(prep, temperatura, modelo, sistema=None, unir_sistema=False):
+    """sistema: instrucciones alternativas (evaluación); unir_sistema: mandarlas dentro del mensaje del usuario."""
     pedido = armar_pedido(prep)
+    sistema = sistema or SISTEMA
     if modelo is None:  # local: el servidor fuerza el formato (sin cambios desde el 4/12)
         return {
             "messages": [
-                {"role": "system", "content": SISTEMA},
+                {"role": "system", "content": sistema},
                 {"role": "user", "content": pedido},
             ],
             "temperature": temperatura,
@@ -110,12 +119,10 @@ def armar_cuerpo(prep, temperatura, modelo):
             "response_format": {"type": "json_schema", "json_schema": {"name": "titulo", "schema": ESQUEMA}},
             "chat_template_kwargs": {"enable_thinking": False},
         }
-    return {  # Cloudflare: el formato se pide en el texto
+    return {  # Cloudflare o Google: el formato se pide en el texto
         "model": modelo,
-        "messages": [
-            {"role": "system", "content": SISTEMA},
-            {"role": "user", "content": f"{pedido}\n\n{FORMATO}"},
-        ],
+        "messages": ([{"role": "user", "content": f"{sistema}\n\n{pedido}\n\n{FORMATO}"}] if unir_sistema else
+                     [{"role": "system", "content": sistema}, {"role": "user", "content": f"{pedido}\n\n{FORMATO}"}]),
         "temperature": temperatura,
         # Gemma 4 razona antes de responder: sin esto, gastaba todo el límite pensando y la respuesta
         # llegaba vacía (10/12). Se apaga el razonamiento y se da margen por si igual razona.
@@ -136,11 +143,23 @@ def extraer_json(texto):
     return salida
 
 
-def redactar(prep, temperatura=0.2, intentos=2):
+_UNIR_SISTEMA = False  # se prende solo si Google rechaza las instrucciones de sistema
+
+
+def redactar(prep, temperatura=0.2, intentos=2, sistema=None):
+    global _UNIR_SISTEMA
     url, encabezados, modelo = destino()
-    datos = json.dumps(armar_cuerpo(prep, temperatura, modelo)).encode()
+    google = os.environ.get("PROVEEDOR") == "google"
+    def cuerpo_para(unir):
+        c = armar_cuerpo(prep, temperatura, modelo, sistema, unir)
+        if google:  # la API de Google usa los nombres estándar y no acepta los de la plantilla
+            c.pop("chat_template_kwargs", None)
+            c["max_tokens"] = c.pop("max_completion_tokens", 1500)
+        return c
+
+    datos = json.dumps(cuerpo_para(_UNIR_SISTEMA)).encode()
     ultimo_error = None
-    for _ in range(intentos):
+    for intento in range(intentos + (3 if google else 0)):
         t0 = time.time()
         try:
             req = urllib.request.Request(url, data=datos, headers=encabezados)
@@ -160,8 +179,18 @@ def redactar(prep, temperatura=0.2, intentos=2):
         except urllib.error.HTTPError as e:
             cuerpo = e.read().decode(errors="replace")[:300]
             # 429: se terminó el cupo del día o hay demasiados pedidos. No tiene sentido seguir en esta vuelta.
+            if e.code == 429 and google:  # el plan gratis de Google limita pedidos por minuto: se espera y se reintenta
+                time.sleep(20 * (intento + 1))
+                ultimo_error = f"HTTP 429: {cuerpo}"
+                continue
             if e.code == 429:
                 return {"error": f"HTTP 429: {cuerpo}", "cortar": True}
+            if e.code == 400 and google and not _UNIR_SISTEMA and "instruction" in cuerpo.lower():
+                _UNIR_SISTEMA = True
+                datos = json.dumps(cuerpo_para(True)).encode()
+                continue
+            if e.code >= 500 and google:
+                time.sleep(5)
             ultimo_error = f"HTTP {e.code}: {cuerpo}"
         except Exception as e:  # noqa: BLE001 - se registra y se reintenta una vez
             ultimo_error = repr(e)
