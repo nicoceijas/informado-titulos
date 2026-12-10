@@ -4,7 +4,7 @@ Le habla al modelo por la API compatible con OpenAI, en uno de dos lugares:
 - local: un llama-server (llama.cpp) en la misma máquina, con Qwen 3.5 4B;
 - cloudflare (10/12, pedido de Nico): Workers AI, si el workflow pone PROVEEDOR=cloudflare
   y pasa CF_CUENTA, CF_CLAVE y CF_MODELO.
-- google (10/12, solo para la evaluación): el mismo Gemma 4 en Google AI Studio, si el workflow
+- google (10/12, solo para la evaluación del repositorio informado-evaluacion): el mismo Gemma 4 en Google AI Studio, si el workflow
   pone PROVEEDOR=google y pasa GEMINI_API_KEY (y opcionalmente GEMINI_MODELO).
 La respuesta es un JSON con cuatro campos, en este orden, para que el modelo primero
 discrimine y recién después titule:
