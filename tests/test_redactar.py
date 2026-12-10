@@ -21,6 +21,7 @@ def test_con_cloudflare_lleva_cuenta_clave_y_modelo():
     assert enc["Authorization"] == "Bearer k" and modelo == MODELO_CF
     cuerpo = armar_cuerpo(PREP, 0.2, modelo)
     assert cuerpo["model"] == MODELO_CF and "response_format" not in cuerpo
+    assert cuerpo["chat_template_kwargs"] == {"enable_thinking": False} and "max_tokens" not in cuerpo
     assert '"titulo"' in cuerpo["messages"][1]["content"]
 
 

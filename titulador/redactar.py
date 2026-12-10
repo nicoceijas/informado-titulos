@@ -117,7 +117,10 @@ def armar_cuerpo(prep, temperatura, modelo):
             {"role": "user", "content": f"{pedido}\n\n{FORMATO}"},
         ],
         "temperature": temperatura,
-        "max_tokens": 400,
+        # Gemma 4 razona antes de responder: sin esto, gastaba todo el límite pensando y la respuesta
+        # llegaba vacía (10/12). Se apaga el razonamiento y se da margen por si igual razona.
+        "chat_template_kwargs": {"enable_thinking": False},
+        "max_completion_tokens": 1500,
     }
 
 
@@ -143,7 +146,13 @@ def redactar(prep, temperatura=0.2, intentos=2):
             req = urllib.request.Request(url, data=datos, headers=encabezados)
             with urllib.request.urlopen(req, timeout=900) as r:
                 resp = json.load(r)
-            salida = extraer_json(resp["choices"][0]["message"]["content"])
+            eleccion = resp["choices"][0]
+            mensaje = eleccion.get("message") or {}
+            texto = mensaje.get("content") or ""
+            if not texto.strip():
+                raise ValueError(f"respuesta vacía · fin: {eleccion.get('finish_reason')} · "
+                                 f"uso: {resp.get('usage')} · campos: {sorted(mensaje)}")
+            salida = extraer_json(texto)
             salida["titulo"] = limpiar_titulo(salida.get("titulo", ""))
             salida["segundos"] = round(time.time() - t0, 1)
             salida["tokens"] = resp.get("usage", {})
