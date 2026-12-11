@@ -1,0 +1,82 @@
+name: Evaluar el titulador
+
+# Titula el conjunto de prueba (evaluacion/conjunto.json) y compara cada título con su ficha
+# (evaluacion/fichas.jsonl). Se lanza a mano. No toca producción: guarda el resultado en
+# evaluacion/resultados/. Pedido de Nico, 10/12. Evalúa el código de la rama desde la que se lanza:
+# main para medir producción, o una rama corta para probar un cambio antes de unirlo.
+# - google: Gemma 4 en Google AI Studio (secreto GEMINI_API_KEY). No gasta el cupo de Cloudflare.
+# - cloudflare: el mismo modelo que producción. Gasta unas 2.400 neuronas por vuelta de 150 historias.
+
+on:
+  workflow_dispatch:
+    inputs:
+      proveedor:
+        description: "Dónde corre el modelo"
+        type: choice
+        options: [google, cloudflare]
+        default: google
+      limite:
+        description: "Cuántas historias (0 = las 150)"
+        default: "0"
+      casos:
+        description: "Casos puntuales, separados por coma (opcional)"
+        default: ""
+      instrucciones:
+        description: "Archivo de instrucciones alternativas, por ejemplo evaluacion/variantes/v2.txt (vacío = las de producción)"
+        default: ""
+      nombre:
+        description: "Nombre de la variante"
+        default: "base"
+
+concurrency:
+  group: evaluar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  evaluar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar spaCy y su paquete de español
+        run: |
+          pip install -r requirements.txt
+          python -m spacy download es_core_news_md
+
+      - name: Evaluar
+        env:
+          PROVEEDOR: ${{ inputs.proveedor }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_CUENTA: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_CLAVE: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_MODELO: ${{ vars.TITULADOR_MODELO_CF || '@cf/google/gemma-4-26b-a4b-it' }}
+          LIMITE: ${{ inputs.limite }}
+          CASOS: ${{ inputs.casos }}
+          INSTRUCCIONES: ${{ inputs.instrucciones }}
+          NOMBRE: ${{ inputs.nombre }}
+          TITULADOR_REF: ${{ github.ref_name }}
+        run: |
+          python -m titulador.evaluar --limite "$LIMITE" --casos "$CASOS" --instrucciones "$INSTRUCCIONES" --nombre "$NOMBRE"
+
+      - name: Guardar el resultado
+        if: always()
+        env:
+          NOMBRE: ${{ inputs.nombre }}
+          PROVEEDOR: ${{ inputs.proveedor }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain evaluacion/resultados)" ]; then
+            git add evaluacion/resultados
+            git commit -q -m "Evaluación del titulador: $NOMBRE · $PROVEEDOR"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
