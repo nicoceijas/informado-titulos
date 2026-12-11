@@ -103,7 +103,7 @@
 {"c": "c103", "t": "mezclado", "h": "Santa Cruz: la Justicia le cedió a la provincia estancias de Báez (y Perito Moreno)", "d": [["perito moreno", "baez", "vidal", "santa cruz", "alquinta"]], "n": []}
 {"c": "c104", "t": "evolucion", "h": "El Gobierno insiste contra Sea Lion tras el fallo adverso del Tribunal del Mar", "d": [["malvinas", "sea lion", "tribunal del mar"], ["fallo", "comunicado", "rechaz", "gobierno", "quirno", "accion"]], "n": ["define este sabado", "se conoce el veredicto", "anticip"]}
 {"c": "c105", "t": "hecho", "h": "La Justicia rechazó otra vez quitarle la tobillera a Cristina Kirchner", "d": [["cristina", "kirchner", "cfk"], ["tobillera", "domiciliaria", "restricc"], ["rechaz", "mantuv", "nego"]], "n": []}
-{"c": "c106", "t": "hecho", "h": "El Gobierno reunió la mesa política para la agenda de extraordinarias, sin Santiago Caputo", "d": [["mesa politica"], ["extraordinarias", "agenda", "legislativ", "caputo", "karina"]], "n": []}
+{"c": "c106", "t": "hecho", "h": "El Gobierno reunió la mesa política para la agenda de extraordinarias, sin Santiago Caputo", "d": [["mesa politica", "agenda legislativa", "extraordinarias", "agenda"], ["extraordinarias", "agenda", "legislativ", "caputo", "karina"]], "n": []}
 {"c": "c107", "t": "evolucion", "h": "Milei convocó por decreto a sesiones extraordinarias con Presupuesto, reforma electoral y Súper RIGI", "d": [["extraordinarias"], ["convoc", "decreto", "temario", "proyecto", "presupuesto"]], "n": []}
 {"c": "c108", "t": "hecho", "h": "Diputados convirtió en ley la reforma del Banco Central", "d": [["banco central", "bcra", "carta organica"], ["ley", "aprob", "reforma"]], "n": []}
 {"c": "c109", "t": "evolucion", "h": "La Procuración dictaminó que la Corte no debe intervenir en la reelección de Jaldo", "d": [["jaldo", "insfran", "reelecc"], ["procuracion", "corte", "dictamin"]], "n": []}
@@ -143,7 +143,7 @@
 {"c": "c143", "t": "hecho", "h": "Los farmacéuticos presentaron un amparo contra la desregulación de productos biomédicos", "d": [["farmaceutic"], ["amparo", "desregul", "biomedic"]], "n": []}
 {"c": "c144", "t": "hecho", "h": "La CGT marchó por la crisis de las obras sociales", "d": [["cgt"], ["obras sociales", "salud"]], "n": []}
 {"c": "c145", "t": "hecho", "h": "El Gobierno exigió a las universidades garantizar los exámenes finales pese al paro", "d": [["universidad", "docente"], ["examen", "finales", "paro"]], "n": []}
-{"c": "c146", "t": "hecho", "h": "ATE-ANAC profundiza los paros en los aeropuertos en diciembre", "d": [["aeropuerto", "anac", "vuelo"], ["paro", "medida", "demora"]], "n": []}
+{"c": "c146", "t": "hecho", "h": "ATE-ANAC profundiza los paros en los aeropuertos en diciembre", "d": [["aeropuerto", "anac", "vuelo"], ["paro", "medida", "demora", "plan de lucha", "lucha", "protesta"]], "n": []}
 {"c": "c147", "t": "hecho", "h": "La CGT respaldó el informe de pobreza de la UCA", "d": [["cgt", "uca"], ["pobreza", "respald", "defend"]], "n": []}
 {"c": "c148", "t": "hecho", "h": "ATE homenajeará a Mario Santucho tras la suspensión del acto en la UBA", "d": [["santucho"], ["ate"], ["homenaj"]], "n": []}
 {"c": "c149", "t": "hecho", "h": "Denunciaron a Catalano, Bregman y Santucho hijo por el homenaje en ATE", "d": [["denunci"], ["catalano", "bregman", "santucho"]], "n": []}
