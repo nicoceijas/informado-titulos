@@ -1,0 +1,721 @@
+{
+ "generado": "2026-12-11T02:29:48+00:00",
+ "nombre": "calibracion",
+ "proveedor": "cloudflare",
+ "modelo": "@cf/google/gemma-4-26b-a4b-it",
+ "instrucciones": "producción",
+ "rama": "main",
+ "resumen": {
+  "historias": 30,
+  "tituladas": 30,
+  "errores": 0,
+  "cumplen": 0.933,
+  "cumplen_ficha": 0.933,
+  "descartados": 0.0,
+  "inventados": 0,
+  "por_tipo": {
+   "evolucion": "2/2",
+   "hecho": "20/22",
+   "mezclado": "2/2",
+   "servicio": "2/2",
+   "sin_hecho": "2/2"
+  },
+  "alcanza_objetivo": true
+ },
+ "filas": [
+  {
+   "caso": "c001",
+   "tipo": "hecho",
+   "hecho": "Cortes en las autopistas Lugones y Dellepiane el fin de semana por obras",
+   "titulo": "Cerrarán las autopistas Lugones y Dellepiane por obras en el Paso Bajo Nivel",
+   "hecho_modelo": "Cierre de las autopistas Lugones y Dellepiane por obras viales",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.5,
+   "tokens": {
+    "prompt_tokens": 823,
+    "completion_tokens": 166,
+    "total_tokens": 989,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.009090423583984
+   }
+  },
+  {
+   "caso": "c002",
+   "tipo": "hecho",
+   "hecho": "Los 10K nocturnos de Puerto Madero cerraron la temporada de running",
+   "titulo": "Se corrieron los 10K nocturnos de adidas en Puerto Madero",
+   "hecho_modelo": "Se realizó la carrera adidas HyperNight 10K en Puerto Madero",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 802,
+    "completion_tokens": 149,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.354545593261719
+   }
+  },
+  {
+   "caso": "c003",
+   "tipo": "hecho",
+   "hecho": "Un taxista arrastró a un conductor tras una pelea de tránsito en Villa del Parque",
+   "titulo": "Un taxista arrastró a un conductor tras una pelea de tránsito en Villa del Parque",
+   "hecho_modelo": "Un taxista arrastró a un conductor tras una pelea de tránsito",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.4,
+   "tokens": {
+    "prompt_tokens": 841,
+    "completion_tokens": 174,
+    "total_tokens": 1015,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.390909194946289
+   }
+  },
+  {
+   "caso": "c004",
+   "tipo": "mezclado",
+   "hecho": "Problemas en la línea D y el Premetro; el Mitre cierra el fin de semana largo",
+   "titulo": "La Línea D del subte normalizó su servicio y el Premetro sigue interrumpido",
+   "hecho_modelo": "La Línea D del subte y el Premetro sufrieron interrupciones en su servicio",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 900,
+    "completion_tokens": 150,
+    "total_tokens": 1050,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.272727012634277
+   }
+  },
+  {
+   "caso": "c005",
+   "tipo": "hecho",
+   "hecho": "Llegan coches nuevos de China para las líneas A y C del subte",
+   "titulo": "Llegan nuevos vagones desde China para las líneas A y C del Subte",
+   "hecho_modelo": "Llegada de nuevos vagones desde China para las líneas A y C del Subte",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 717,
+    "completion_tokens": 143,
+    "total_tokens": 860,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 8.672725677490234
+   }
+  },
+  {
+   "caso": "c006",
+   "tipo": "hecho",
+   "hecho": "La sudestada inundó zonas de Tigre, Quilmes y Avellaneda",
+   "titulo": "La sudestada provocó inundaciones en Tigre, Avellaneda y Quilmes",
+   "hecho_modelo": "La sudestada provocó inundaciones en diversas localidades del AMBA",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 863,
+    "completion_tokens": 158,
+    "total_tokens": 1021,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.409089088439941
+   }
+  },
+  {
+   "caso": "c007",
+   "tipo": "hecho",
+   "hecho": "Filas de cuadras por una búsqueda de 42 empleos en un restaurante porteño",
+   "titulo": "Cientos de personas hicieron fila para trabajar en el restaurante Alé Alé",
+   "hecho_modelo": "Una búsqueda laboral para cubrir puestos en el restaurante Alé Alé generó largas filas de personas",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: empleo/trabajo/puesto"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.7,
+   "tokens": {
+    "prompt_tokens": 796,
+    "completion_tokens": 151,
+    "total_tokens": 947,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 9.609088897705078
+   }
+  },
+  {
+   "caso": "c008",
+   "tipo": "hecho",
+   "hecho": "La Ciudad reduce ABL y patentes desde enero (y plan de regularización de deudas)",
+   "titulo": "CABA lanzó un plan para regularizar deudas de ABL y Patentes",
+   "hecho_modelo": "El gobierno porteño lanzó un plan para regularizar deudas de ABL y Patentes",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 741,
+    "completion_tokens": 145,
+    "total_tokens": 886,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 10.690908432006836
+   }
+  },
+  {
+   "caso": "c009",
+   "tipo": "servicio",
+   "hecho": "Calendario escolar porteño: fin de clases 2026 e inicio 2027",
+   "titulo": "El gobierno de CABA confirmó cuándo empiezan las clases en 2027",
+   "hecho_modelo": "El gobierno porteño confirmó las fechas de inicio de clases para 2027",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.4,
+   "tokens": {
+    "prompt_tokens": 677,
+    "completion_tokens": 139,
+    "total_tokens": 816,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 9.945454597473145
+   }
+  },
+  {
+   "caso": "c010",
+   "tipo": "hecho",
+   "hecho": "La Ciudad reglamentó la Capacidad Constructiva Adicional para desarrollar el sur",
+   "titulo": "Reglamentaron la Capacidad Constructiva Adicional en la Ciudad",
+   "hecho_modelo": "Se reglamentó la Capacidad Constructiva Adicional para generar y transferir metros cuadrados edificables",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 726,
+    "completion_tokens": 142,
+    "total_tokens": 868,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 10.472726821899414
+   }
+  },
+  {
+   "caso": "c011",
+   "tipo": "servicio",
+   "hecho": "Cómo funcionan transporte y servicios en el feriado largo del 8 de diciembre",
+   "titulo": "El transporte y los servicios públicos funcionarán con cambios el 8 de diciembre en el AMBA",
+   "hecho_modelo": "El funcionamiento del transporte y servicios públicos durante el feriado del 8 de diciembre",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.5,
+   "tokens": {
+    "prompt_tokens": 688,
+    "completion_tokens": 169,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 10.863636016845703
+   }
+  },
+  {
+   "caso": "c012",
+   "tipo": "hecho",
+   "hecho": "Inhabilitaron de por vida al conductor borracho que chocó una parada en la Ruta 2",
+   "titulo": "Un conductor alcoholizado chocó una parada de colectivos y atropelló a un hombre en la Ruta 2",
+   "hecho_modelo": "Un conductor alcoholizado chocó contra una parada de colectivos y atropelló a un hombre en la Ruta 2",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: inhabilit"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.3,
+   "tokens": {
+    "prompt_tokens": 892,
+    "completion_tokens": 169,
+    "total_tokens": 1061,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.718181610107422
+   }
+  },
+  {
+   "caso": "c013",
+   "tipo": "hecho",
+   "hecho": "Nuevo motín en el instituto de menores de Lomas de Zamora",
+   "titulo": "Hubo un motín en el instituto de menores de Lomas de Zamora",
+   "hecho_modelo": "Motín en un instituto de menores de Lomas de Zamora",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.6,
+   "tokens": {
+    "prompt_tokens": 1216,
+    "completion_tokens": 192,
+    "total_tokens": 1408,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.290908813476562
+   }
+  },
+  {
+   "caso": "c014",
+   "tipo": "hecho",
+   "hecho": "Bajan las patentes en CABA desde enero de 2027",
+   "titulo": "Bajan las patentes en CABA desde enero de 2027",
+   "hecho_modelo": "Baja de patentes en CABA desde enero de 2027",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 736,
+    "completion_tokens": 162,
+    "total_tokens": 898,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.109090805053711
+   }
+  },
+  {
+   "caso": "c015",
+   "tipo": "hecho",
+   "hecho": "Multas inmediatas y sin aviso por estacionar en doble fila en CABA",
+   "titulo": "CABA aplica multas inmediatas por estacionar en doble fila",
+   "hecho_modelo": "El Gobierno de la Ciudad de Buenos Aires endureció los controles y aplica multas inmediatas por estacionar en doble fila",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 827,
+    "completion_tokens": 148,
+    "total_tokens": 975,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.554545402526855
+   }
+  },
+  {
+   "caso": "c016",
+   "tipo": "hecho",
+   "hecho": "Puma cerró su fábrica de Chamical y despidió a 50 trabajadores",
+   "titulo": "Puma cerró su fábrica en Chamical y despidió a 50 empleados",
+   "hecho_modelo": "Puma cerró su fábrica en Chamical y despidió a 50 empleados",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.7,
+   "tokens": {
+    "prompt_tokens": 987,
+    "completion_tokens": 166,
+    "total_tokens": 1153,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.75454330444336
+   }
+  },
+  {
+   "caso": "c017",
+   "tipo": "hecho",
+   "hecho": "El Senado convirtió en ley el endurecimiento de penas por vandalismo rural",
+   "titulo": "El Senado convirtió en ley el proyecto de vandalismo rural",
+   "hecho_modelo": "El Senado convirtió en ley el proyecto de vandalismo rural",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.5,
+   "tokens": {
+    "prompt_tokens": 843,
+    "completion_tokens": 155,
+    "total_tokens": 998,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.890909194946289
+   }
+  },
+  {
+   "caso": "c018",
+   "tipo": "sin_hecho",
+   "hecho": "Promociones del Black Friday 2026",
+   "titulo": "Comienza el Black Friday 2026 con descuentos en Argentina",
+   "hecho_modelo": "Comienzo de las promociones y descuentos por el Black Friday 2026",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.3,
+   "tokens": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 189,
+    "total_tokens": 1396,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 14.381815910339355
+   }
+  },
+  {
+   "caso": "c019",
+   "tipo": "hecho",
+   "hecho": "YPF presentó al RIGI el proyecto Narambuena, en el norte de Vaca Muerta",
+   "titulo": "YPF presentó un proyecto de US$11.688 millones para el RIGI en Vaca Muerta",
+   "hecho_modelo": "YPF presentó un proyecto de US$11.688 millones para ingresar al RIGI",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.1,
+   "tokens": {
+    "prompt_tokens": 1097,
+    "completion_tokens": 170,
+    "total_tokens": 1267,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.609090805053711
+   }
+  },
+  {
+   "caso": "c020",
+   "tipo": "sin_hecho",
+   "hecho": "Montos de ANSES y salarios de diciembre con aumento y aguinaldo",
+   "titulo": "ANSES confirmó los pagos de diciembre con aumento y aguinaldo",
+   "hecho_modelo": "ANSES confirmó los pagos de diciembre con aumento y aguinaldo",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 8.0,
+   "tokens": {
+    "prompt_tokens": 1078,
+    "completion_tokens": 243,
+    "total_tokens": 1321,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 14.681816101074219
+   }
+  },
+  {
+   "caso": "c021",
+   "tipo": "evolucion",
+   "hecho": "La economía argentina entró en recesión técnica según el INDEC",
+   "titulo": "La economía argentina entró en recesión técnica tras dos trimestres de caída",
+   "hecho_modelo": "La economía argentina entró en recesión técnica tras dos trimestres de caída",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.3,
+   "tokens": {
+    "prompt_tokens": 1383,
+    "completion_tokens": 167,
+    "total_tokens": 1550,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.381815910339355
+   }
+  },
+  {
+   "caso": "c022",
+   "tipo": "evolucion",
+   "hecho": "Acuerdo para recuperar los ramales C14 y C15 del Belgrano Cargas con fondos mineros",
+   "titulo": "Firmarán un convenio para recuperar ramales del Belgrano Cargas en Salta",
+   "hecho_modelo": "Se firma un convenio para recuperar los ramales C14 y C15 del Belgrano Cargas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 888,
+    "completion_tokens": 155,
+    "total_tokens": 1043,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.299999237060547
+   }
+  },
+  {
+   "caso": "c023",
+   "tipo": "hecho",
+   "hecho": "El Gobierno confirmó un bono de hasta $70.000 para jubilados en diciembre",
+   "titulo": "El Gobierno confirmó un bono de hasta $70.000 para jubilados en diciembre",
+   "hecho_modelo": "El Gobierno confirmó el pago de un bono de hasta $70.000 para jubilados y pensionados en diciembre",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.4,
+   "tokens": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 208,
+    "total_tokens": 1361,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.154544830322266
+   }
+  },
+  {
+   "caso": "c024",
+   "tipo": "hecho",
+   "hecho": "Subieron las acciones de las petroleras de Malvinas tras el fallo del Tribunal del Mar",
+   "titulo": "El Gobierno sancionará a accionistas de Navitas tras el fallo del Tribunal del Mar en Malvinas",
+   "hecho_modelo": "El Gobierno anunció nuevas sanciones contra accionistas de Navitas tras el fallo del Tribunal del Mar por el petróleo en Malvinas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.1,
+   "tokens": {
+    "prompt_tokens": 1033,
+    "completion_tokens": 217,
+    "total_tokens": 1250,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.309091567993164
+   }
+  },
+  {
+   "caso": "c025",
+   "tipo": "hecho",
+   "hecho": "Recesión técnica confirmada; Caputo la relativizó",
+   "titulo": "La economía argentina entró en recesión técnica tras dos trimestres negativos",
+   "hecho_modelo": "La economía argentina entró en recesión técnica tras dos trimestres negativos",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 1497,
+    "completion_tokens": 160,
+    "total_tokens": 1657,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 16.227270126342773
+   }
+  },
+  {
+   "caso": "c026",
+   "tipo": "hecho",
+   "hecho": "El Gobierno postergó hasta enero de 2027 la suba de impuestos a los combustibles",
+   "titulo": "El Gobierno postergó la suba de impuestos a los combustibles hasta enero de 2027",
+   "hecho_modelo": "El Gobierno postergó la suba de los impuestos a los combustibles",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.9,
+   "tokens": {
+    "prompt_tokens": 943,
+    "completion_tokens": 162,
+    "total_tokens": 1105,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.245452880859375
+   }
+  },
+  {
+   "caso": "c027",
+   "tipo": "hecho",
+   "hecho": "El 72% de los trabajadores no cubre la canasta básica",
+   "titulo": "El 72% de los trabajadores no cubre la canasta básica según la UBA",
+   "hecho_modelo": "El 72% de los trabajadores argentinos no gana lo suficiente para cubrir la canasta básica",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.1,
+   "tokens": {
+    "prompt_tokens": 889,
+    "completion_tokens": 136,
+    "total_tokens": 1025,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.045453071594238
+   }
+  },
+  {
+   "caso": "c028",
+   "tipo": "hecho",
+   "hecho": "Telecom completó la compra de Telefónica",
+   "titulo": "Telecom completó la compra de Telefónica tras recibir los avales regulatorios",
+   "hecho_modelo": "Telecom completó la compra de Telefónica tras recibir los avales regulatorios",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 905,
+    "completion_tokens": 198,
+    "total_tokens": 1103,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.62727165222168
+   }
+  },
+  {
+   "caso": "c029",
+   "tipo": "hecho",
+   "hecho": "Cambios en los pliegos de la licitación del Belgrano Cargas",
+   "titulo": "El Gobierno modifica la licitación del Belgrano Cargas para incluir fondos de la minería",
+   "hecho_modelo": "El Gobierno modifica los pliegos de la licitación del Belgrano Cargas tras un reclamo provincial",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.0,
+   "tokens": {
+    "prompt_tokens": 955,
+    "completion_tokens": 219,
+    "total_tokens": 1174,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.654544830322266
+   }
+  },
+  {
+   "caso": "c030",
+   "tipo": "mezclado",
+   "hecho": "Arranca el proyecto Argentina LNG de YPF, Eni y XRG (mezclado con El Al)",
+   "titulo": "Firmaron el acuerdo de Argentina LNG por u$s50.750 millones",
+   "hecho_modelo": "Se firmó el acuerdo de inversión privada Argentina LNG por u$s50.750 millones",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.2,
+   "tokens": {
+    "prompt_tokens": 1527,
+    "completion_tokens": 191,
+    "total_tokens": 1718,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 19.09090805053711
+   }
+  }
+ ]
+}
