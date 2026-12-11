@@ -1,0 +1,3496 @@
+{
+ "generado": "2026-12-11T02:42:15+00:00",
+ "nombre": "base",
+ "proveedor": "cloudflare",
+ "modelo": "@cf/google/gemma-4-26b-a4b-it",
+ "instrucciones": "producción",
+ "rama": "fichas-ajuste",
+ "resumen": {
+  "historias": 150,
+  "tituladas": 150,
+  "errores": 0,
+  "cumplen": 0.94,
+  "cumplen_ficha": 0.94,
+  "descartados": 0.0,
+  "inventados": 0,
+  "por_tipo": {
+   "evolucion": "24/25",
+   "hecho": "95/102",
+   "mezclado": "14/15",
+   "servicio": "5/5",
+   "sin_hecho": "3/3"
+  },
+  "alcanza_objetivo": true
+ },
+ "filas": [
+  {
+   "caso": "c001",
+   "tipo": "hecho",
+   "hecho": "Cortes en las autopistas Lugones y Dellepiane el fin de semana por obras",
+   "titulo": "Cerrarán las autopistas Lugones y Dellepiane por obras viales",
+   "hecho_modelo": "Cierre de las autopistas Lugones y Dellepiane por obras viales",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 823,
+    "completion_tokens": 159,
+    "total_tokens": 982,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.072725296020508
+   }
+  },
+  {
+   "caso": "c002",
+   "tipo": "hecho",
+   "hecho": "Los 10K nocturnos de Puerto Madero cerraron la temporada de running",
+   "titulo": "Se corrieron los 10K nocturnos de adidas en Puerto Madero",
+   "hecho_modelo": "Se realizó la carrera adidas HyperNight 10K en Puerto Madero",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 802,
+    "completion_tokens": 149,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.354545593261719
+   }
+  },
+  {
+   "caso": "c003",
+   "tipo": "hecho",
+   "hecho": "Un taxista arrastró a un conductor tras una pelea de tránsito en Villa del Parque",
+   "titulo": "Un taxista arrastró a un conductor tras una pelea de tránsito en Villa del Parque",
+   "hecho_modelo": "Un taxista arrastró a un conductor tras una pelea de tránsito",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.4,
+   "tokens": {
+    "prompt_tokens": 841,
+    "completion_tokens": 174,
+    "total_tokens": 1015,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.390909194946289
+   }
+  },
+  {
+   "caso": "c004",
+   "tipo": "mezclado",
+   "hecho": "Problemas en la línea D y el Premetro; el Mitre cierra el fin de semana largo",
+   "titulo": "La Línea D del subte y el Premetro sufrieron interrupciones por problemas técnicos",
+   "hecho_modelo": "La Línea D del subte y el Premetro sufrieron interrupciones en su servicio",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.6,
+   "tokens": {
+    "prompt_tokens": 900,
+    "completion_tokens": 146,
+    "total_tokens": 1046,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.418180465698242
+   }
+  },
+  {
+   "caso": "c005",
+   "tipo": "hecho",
+   "hecho": "Llegan coches nuevos de China para las líneas A y C del subte",
+   "titulo": "Llegan nuevos vagones desde China para las líneas A y C del Subte",
+   "hecho_modelo": "Llegada de nuevos vagones desde China para las líneas A y C del Subte",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 717,
+    "completion_tokens": 143,
+    "total_tokens": 860,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 10.418182373046875
+   }
+  },
+  {
+   "caso": "c006",
+   "tipo": "hecho",
+   "hecho": "La sudestada inundó zonas de Tigre, Quilmes y Avellaneda",
+   "titulo": "La sudestada provocó inundaciones en Tigre, Avellaneda y Quilmes",
+   "hecho_modelo": "La sudestada y la crecida del Río de la Plata provocaron inundaciones en el AMBA",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 863,
+    "completion_tokens": 168,
+    "total_tokens": 1031,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.42727279663086
+   }
+  },
+  {
+   "caso": "c007",
+   "tipo": "hecho",
+   "hecho": "Filas de cuadras por una búsqueda de 42 empleos en un restaurante porteño",
+   "titulo": "Cientos de personas hicieron fila para trabajar en el restaurante Alé Alé",
+   "hecho_modelo": "Una búsqueda laboral para cubrir puestos en el restaurante Alé Alé generó largas filas de personas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.2,
+   "tokens": {
+    "prompt_tokens": 796,
+    "completion_tokens": 168,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.818181991577148
+   }
+  },
+  {
+   "caso": "c008",
+   "tipo": "hecho",
+   "hecho": "La Ciudad reduce ABL y patentes desde enero (y plan de regularización de deudas)",
+   "titulo": "CABA lanzó un plan para regularizar deudas de ABL y Patentes",
+   "hecho_modelo": "El gobierno porteño lanzó un plan para regularizar deudas de ABL y Patentes",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 741,
+    "completion_tokens": 165,
+    "total_tokens": 906,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.236363410949707
+   }
+  },
+  {
+   "caso": "c009",
+   "tipo": "servicio",
+   "hecho": "Calendario escolar porteño: fin de clases 2026 e inicio 2027",
+   "titulo": "El gobierno de CABA confirmó cuándo empiezan las clases en 2027",
+   "hecho_modelo": "El gobierno porteño confirmó las fechas de inicio de clases para 2027",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 677,
+    "completion_tokens": 139,
+    "total_tokens": 816,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 9.945454597473145
+   }
+  },
+  {
+   "caso": "c010",
+   "tipo": "hecho",
+   "hecho": "La Ciudad reglamentó la Capacidad Constructiva Adicional para desarrollar el sur",
+   "titulo": "Reglamentaron la Capacidad Constructiva Adicional en la Ciudad",
+   "hecho_modelo": "Se reglamentó la Capacidad Constructiva Adicional para generar y transferir metros cuadrados edificables",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.6,
+   "tokens": {
+    "prompt_tokens": 726,
+    "completion_tokens": 142,
+    "total_tokens": 868,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 10.472726821899414
+   }
+  },
+  {
+   "caso": "c011",
+   "tipo": "servicio",
+   "hecho": "Cómo funcionan transporte y servicios en el feriado largo del 8 de diciembre",
+   "titulo": "El transporte y los servicios públicos funcionarán con cambios el 8 de diciembre en el AMBA",
+   "hecho_modelo": "El funcionamiento del transporte y servicios públicos durante el feriado del 8 de diciembre",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 688,
+    "completion_tokens": 169,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 10.863636016845703
+   }
+  },
+  {
+   "caso": "c012",
+   "tipo": "hecho",
+   "hecho": "Inhabilitaron de por vida al conductor borracho que chocó una parada en la Ruta 2",
+   "titulo": "Un conductor alcoholizado chocó una parada de colectivos y atropelló a un hombre en la Ruta 2",
+   "hecho_modelo": "Un conductor alcoholizado chocó contra una parada de colectivos y atropelló a un hombre en la Ruta 2",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: inhabilit"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 893,
+    "completion_tokens": 166,
+    "total_tokens": 1059,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.645454406738281
+   }
+  },
+  {
+   "caso": "c013",
+   "tipo": "hecho",
+   "hecho": "Nuevo motín en el instituto de menores de Lomas de Zamora",
+   "titulo": "Hubo un motín en el instituto de menores de Lomas de Zamora",
+   "hecho_modelo": "Motín en un instituto de menores de Lomas de Zamora",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.8,
+   "tokens": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 195,
+    "total_tokens": 1410,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 14.618180274963379
+   }
+  },
+  {
+   "caso": "c014",
+   "tipo": "hecho",
+   "hecho": "Bajan las patentes en CABA desde enero de 2027",
+   "titulo": "Bajan las patentes en CABA desde enero de 2027",
+   "hecho_modelo": "Baja de patentes en CABA desde enero de 2027",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 736,
+    "completion_tokens": 162,
+    "total_tokens": 898,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 9.36363410949707
+   }
+  },
+  {
+   "caso": "c015",
+   "tipo": "hecho",
+   "hecho": "Multas inmediatas y sin aviso por estacionar en doble fila en CABA",
+   "titulo": "CABA endureció las multas por estacionar en doble fila",
+   "hecho_modelo": "El Gobierno de la Ciudad de Buenos Aires endureció los controles y multas por estacionar en doble fila",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.7,
+   "tokens": {
+    "prompt_tokens": 827,
+    "completion_tokens": 144,
+    "total_tokens": 971,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.445454597473145
+   }
+  },
+  {
+   "caso": "c016",
+   "tipo": "hecho",
+   "hecho": "Puma cerró su fábrica de Chamical y despidió a 50 trabajadores",
+   "titulo": "Puma cerró su fábrica en Chamical y despidió a 50 empleados",
+   "hecho_modelo": "Puma cerró su fábrica en Chamical y despidió a 50 empleados",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 987,
+    "completion_tokens": 167,
+    "total_tokens": 1154,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.52727222442627
+   }
+  },
+  {
+   "caso": "c017",
+   "tipo": "hecho",
+   "hecho": "El Senado convirtió en ley el endurecimiento de penas por vandalismo rural",
+   "titulo": "El Senado convirtió en ley el endurecimiento de penas por vandalismo rural",
+   "hecho_modelo": "El Senado convirtió en ley el proyecto de vandalismo rural",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.5,
+   "tokens": {
+    "prompt_tokens": 844,
+    "completion_tokens": 158,
+    "total_tokens": 1002,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.981818199157715
+   }
+  },
+  {
+   "caso": "c018",
+   "tipo": "sin_hecho",
+   "hecho": "Promociones del Black Friday 2026",
+   "titulo": "Comienza el Black Friday 2026 con descuentos en Argentina",
+   "hecho_modelo": "Comienza el Black Friday 2026 con descuentos en diversos sectores comerciales",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.2,
+   "tokens": {
+    "prompt_tokens": 1208,
+    "completion_tokens": 170,
+    "total_tokens": 1378,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.618181228637695
+   }
+  },
+  {
+   "caso": "c019",
+   "tipo": "hecho",
+   "hecho": "YPF presentó al RIGI el proyecto Narambuena, en el norte de Vaca Muerta",
+   "titulo": "YPF presentó un proyecto de US$11.688 millones para el RIGI en Vaca Muerta",
+   "hecho_modelo": "YPF presentó un proyecto de US$11.688 millones para ingresar al RIGI",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.7,
+   "tokens": {
+    "prompt_tokens": 1096,
+    "completion_tokens": 163,
+    "total_tokens": 1259,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 12.66363525390625
+   }
+  },
+  {
+   "caso": "c020",
+   "tipo": "sin_hecho",
+   "hecho": "Montos de ANSES y salarios de diciembre con aumento y aguinaldo",
+   "titulo": "ANSES confirmó los pagos de diciembre con aumento y aguinaldo",
+   "hecho_modelo": "ANSES confirmó los pagos de diciembre con aumento, bono y aguinaldo",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.7,
+   "tokens": {
+    "prompt_tokens": 1078,
+    "completion_tokens": 234,
+    "total_tokens": 1312,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.18181800842285
+   }
+  },
+  {
+   "caso": "c021",
+   "tipo": "evolucion",
+   "hecho": "La economía argentina entró en recesión técnica según el INDEC",
+   "titulo": "La economía argentina entró en recesión técnica tras dos trimestres de caída",
+   "hecho_modelo": "La economía argentina entró en recesión técnica tras dos trimestres de caída",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1383,
+    "completion_tokens": 167,
+    "total_tokens": 1550,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.381815910339355
+   }
+  },
+  {
+   "caso": "c022",
+   "tipo": "evolucion",
+   "hecho": "Acuerdo para recuperar los ramales C14 y C15 del Belgrano Cargas con fondos mineros",
+   "titulo": "Firmarán un convenio para recuperar ramales del Belgrano Cargas en Salta",
+   "hecho_modelo": "Se firma un convenio para recuperar los ramales C14 y C15 del Belgrano Cargas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 888,
+    "completion_tokens": 155,
+    "total_tokens": 1043,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.299999237060547
+   }
+  },
+  {
+   "caso": "c023",
+   "tipo": "hecho",
+   "hecho": "El Gobierno confirmó un bono de hasta $70.000 para jubilados en diciembre",
+   "titulo": "El Gobierno confirmó un bono de hasta $70.000 para jubilados en diciembre",
+   "hecho_modelo": "El Gobierno confirmó el pago de un bono de hasta $70.000 para jubilados y pensionados en diciembre",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.6,
+   "tokens": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 208,
+    "total_tokens": 1361,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.154544830322266
+   }
+  },
+  {
+   "caso": "c024",
+   "tipo": "hecho",
+   "hecho": "Subieron las acciones de las petroleras de Malvinas tras el fallo del Tribunal del Mar",
+   "titulo": "El Gobierno sancionará a accionistas de Navitas tras el fallo del Tribunal del Mar",
+   "hecho_modelo": "El Gobierno anunció sanciones contra accionistas de Navitas tras el fallo del Tribunal del Mar por petróleo en Malvinas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.8,
+   "tokens": {
+    "prompt_tokens": 1033,
+    "completion_tokens": 213,
+    "total_tokens": 1246,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.200000762939453
+   }
+  },
+  {
+   "caso": "c025",
+   "tipo": "hecho",
+   "hecho": "Recesión técnica confirmada; Caputo la relativizó",
+   "titulo": "La economía argentina entró en recesión técnica tras dos trimestres negativos",
+   "hecho_modelo": "La economía argentina entró en recesión técnica tras dos trimestres de caída según el INDEC",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1497,
+    "completion_tokens": 174,
+    "total_tokens": 1671,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 18.35454559326172
+   }
+  },
+  {
+   "caso": "c026",
+   "tipo": "hecho",
+   "hecho": "El Gobierno postergó hasta enero de 2027 la suba de impuestos a los combustibles",
+   "titulo": "El Gobierno postergó la suba de impuestos a los combustibles hasta enero de 2027",
+   "hecho_modelo": "El Gobierno postergó la suba de los impuestos a los combustibles",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 943,
+    "completion_tokens": 161,
+    "total_tokens": 1104,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.218179702758789
+   }
+  },
+  {
+   "caso": "c027",
+   "tipo": "hecho",
+   "hecho": "El 72% de los trabajadores no cubre la canasta básica",
+   "titulo": "El 72% de los trabajadores no cubre la canasta básica según la UBA",
+   "hecho_modelo": "El 72% de los trabajadores argentinos no gana lo suficiente para cubrir la canasta básica",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 889,
+    "completion_tokens": 152,
+    "total_tokens": 1041,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.481816291809082
+   }
+  },
+  {
+   "caso": "c028",
+   "tipo": "hecho",
+   "hecho": "Telecom completó la compra de Telefónica",
+   "titulo": "Telecom completó la compra de Telefónica tras recibir los avales regulatorios",
+   "hecho_modelo": "Telecom completó la compra de Telefónica tras recibir las autorizaciones regulatorias",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.3,
+   "tokens": {
+    "prompt_tokens": 904,
+    "completion_tokens": 204,
+    "total_tokens": 1108,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 12.036361694335938
+   }
+  },
+  {
+   "caso": "c029",
+   "tipo": "hecho",
+   "hecho": "Cambios en los pliegos de la licitación del Belgrano Cargas",
+   "titulo": "El Gobierno modifica la licitación del Belgrano Cargas para incluir fondos de la minería",
+   "hecho_modelo": "El Gobierno modifica los pliegos de la licitación del Belgrano Cargas para incluir financiamiento minero",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 954,
+    "completion_tokens": 173,
+    "total_tokens": 1127,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.390908241271973
+   }
+  },
+  {
+   "caso": "c030",
+   "tipo": "mezclado",
+   "hecho": "Arranca el proyecto Argentina LNG de YPF, Eni y XRG (mezclado con El Al)",
+   "titulo": "Firmaron el acuerdo de Argentina LNG por u$s50.750 millones",
+   "hecho_modelo": "Se firmó el acuerdo de Argentina LNG por u$s50.750 millones",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.2,
+   "tokens": {
+    "prompt_tokens": 1527,
+    "completion_tokens": 186,
+    "total_tokens": 1713,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 17.209089279174805
+   }
+  },
+  {
+   "caso": "c031",
+   "tipo": "evolucion",
+   "hecho": "Aumentaron el colectivo, el subte y los peajes en CABA",
+   "titulo": "Aumentan el colectivo, el subte y los peajes en la Ciudad",
+   "hecho_modelo": "Aumentan las tarifas de colectivo, subte y peajes en la Ciudad",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1478,
+    "completion_tokens": 170,
+    "total_tokens": 1648,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 16.3272705078125
+   }
+  },
+  {
+   "caso": "c032",
+   "tipo": "hecho",
+   "hecho": "El FMI tratará a mediados de diciembre el desembolso de US$900 millones",
+   "titulo": "El FMI tratará en diciembre el desembolso de u$s 900 millones para Argentina",
+   "hecho_modelo": "El FMI tratará la tercera revisión del acuerdo y el desembolso de fondos para Argentina",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.3,
+   "tokens": {
+    "prompt_tokens": 924,
+    "completion_tokens": 165,
+    "total_tokens": 1089,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.899999618530273
+   }
+  },
+  {
+   "caso": "c033",
+   "tipo": "hecho",
+   "hecho": "El Gobierno creó el Agente de Cálculo para medir el peso de los impuestos en los precios",
+   "titulo": "El Gobierno creó un organismo para medir la incidencia de los impuestos en los precios",
+   "hecho_modelo": "El Gobierno creó un organismo para medir la incidencia de los impuestos en los precios",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.7,
+   "tokens": {
+    "prompt_tokens": 984,
+    "completion_tokens": 136,
+    "total_tokens": 1120,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.654545783996582
+   }
+  },
+  {
+   "caso": "c034",
+   "tipo": "evolucion",
+   "hecho": "Empezó a regir el Fondo de Asistencia Laboral para despidos",
+   "titulo": "Entra en vigencia el Fondo de Asistencia Laboral para financiar indemnizaciones",
+   "hecho_modelo": "Entra en vigencia el Fondo de Asistencia Laboral para financiar indemnizaciones",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.7,
+   "tokens": {
+    "prompt_tokens": 1348,
+    "completion_tokens": 187,
+    "total_tokens": 1535,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.609088897705078
+   }
+  },
+  {
+   "caso": "c035",
+   "tipo": "hecho",
+   "hecho": "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre",
+   "titulo": "Las ventas minoristas pyme cayeron 1,2% en noviembre",
+   "hecho_modelo": "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.7,
+   "tokens": {
+    "prompt_tokens": 873,
+    "completion_tokens": 159,
+    "total_tokens": 1032,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.527271270751953
+   }
+  },
+  {
+   "caso": "c036",
+   "tipo": "servicio",
+   "hecho": "Los aumentos de diciembre: transporte, prepagas y alquileres",
+   "titulo": "Aumentan el transporte y los servicios en diciembre",
+   "hecho_modelo": "Aumentan los precios de servicios y transporte en diciembre",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.2,
+   "tokens": {
+    "prompt_tokens": 1300,
+    "completion_tokens": 162,
+    "total_tokens": 1462,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.23636245727539
+   }
+  },
+  {
+   "caso": "c037",
+   "tipo": "hecho",
+   "hecho": "Empezó a regir el Fondo de Asistencia Laboral para despidos",
+   "titulo": "Entra en vigencia el Fondo de Asistencia Laboral para financiar indemnizaciones",
+   "hecho_modelo": "Entra en vigencia el Fondo de Asistencia Laboral para financiar indemnizaciones",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.6,
+   "tokens": {
+    "prompt_tokens": 1348,
+    "completion_tokens": 196,
+    "total_tokens": 1544,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.854543685913086
+   }
+  },
+  {
+   "caso": "c038",
+   "tipo": "mezclado",
+   "hecho": "Se firmó el acuerdo Argentina LNG (mezclado con el vuelo a Tel Aviv)",
+   "titulo": "Inauguraron el primer vuelo directo entre Argentina e Israel",
+   "hecho_modelo": "Inauguración de la primera ruta de vuelos directos entre Argentina e Israel",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: lng/gas licuado/ypf",
+    "no debe: vuelo"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.1,
+   "tokens": {
+    "prompt_tokens": 1566,
+    "completion_tokens": 166,
+    "total_tokens": 1732,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 17.018178939819336
+   }
+  },
+  {
+   "caso": "c039",
+   "tipo": "evolucion",
+   "hecho": "Milei abrió la puerta a recomprar deuda",
+   "titulo": "Milei sugirió una posible recompra de deuda para bajar el riesgo país",
+   "hecho_modelo": "Milei sugirió la posibilidad de realizar una recompra de deuda",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.5,
+   "tokens": {
+    "prompt_tokens": 1504,
+    "completion_tokens": 203,
+    "total_tokens": 1707,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 19.209091186523438
+   }
+  },
+  {
+   "caso": "c040",
+   "tipo": "hecho",
+   "hecho": "Vicuña presentó a Milei la inversión de US$8.700 millones en cobre en San Juan",
+   "titulo": "Confirmaron una inversión de u$s8.700 millones para el proyecto minero Vicuña en San Juan",
+   "hecho_modelo": "BHP y Lundin confirmaron una inversión de u$s8.700 millones para el proyecto de cobre Vicuña",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.5,
+   "tokens": {
+    "prompt_tokens": 1225,
+    "completion_tokens": 195,
+    "total_tokens": 1420,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 14.709089279174805
+   }
+  },
+  {
+   "caso": "c041",
+   "tipo": "hecho",
+   "hecho": "Los exportadores podrán usar la devolución del IVA para pagar impuestos de importación",
+   "titulo": "ARCA permitirá usar devoluciones del IVA para pagar impuestos de importación",
+   "hecho_modelo": "ARCA permitirá utilizar las devoluciones del IVA para pagar impuestos de importación",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 51.4,
+   "tokens": {
+    "prompt_tokens": 936,
+    "completion_tokens": 184,
+    "total_tokens": 1120,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.52727222442627
+   }
+  },
+  {
+   "caso": "c042",
+   "tipo": "hecho",
+   "hecho": "Plus Ultra suspendió los vuelos a Madrid: 25.000 pasajeros afectados",
+   "titulo": "Plus Ultra suspendió los vuelos entre Ezeiza y Madrid con 25.000 pasajeros afectados",
+   "hecho_modelo": "La aerolínea Plus Ultra suspendió los vuelos entre Ezeiza y Madrid",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.7,
+   "tokens": {
+    "prompt_tokens": 776,
+    "completion_tokens": 158,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 9.618180274963379
+   }
+  },
+  {
+   "caso": "c043",
+   "tipo": "hecho",
+   "hecho": "Empezó el tendido del gasoducto submarino para exportar GNL desde Río Negro",
+   "titulo": "Southern Energy inició el tendido del gasoducto submarino para exportar GNL de Vaca Muerta",
+   "hecho_modelo": "Southern Energy inició el tendido del gasoducto submarino para exportar GNL de Vaca Muerta",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.6,
+   "tokens": {
+    "prompt_tokens": 845,
+    "completion_tokens": 167,
+    "total_tokens": 1012,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.236363410949707
+   }
+  },
+  {
+   "caso": "c044",
+   "tipo": "hecho",
+   "hecho": "Milei abrió la puerta a recomprar deuda y el FMI se opone",
+   "titulo": "Milei sugirió una posible recompra de deuda para bajar el riesgo país",
+   "hecho_modelo": "Javier Milei sugirió una posible recompra de deuda para reducir el riesgo país",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1504,
+    "completion_tokens": 188,
+    "total_tokens": 1692,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 17.054542541503906
+   }
+  },
+  {
+   "caso": "c045",
+   "tipo": "hecho",
+   "hecho": "El FMI advirtió por el empleo y el crecimiento antes de aprobar US$900 millones",
+   "titulo": "El FMI se reúne para aprobar un desembolso de US$900 millones para la Argentina",
+   "hecho_modelo": "El FMI se reúne para aprobar un desembolso de US$900 millones para la Argentina",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.4,
+   "tokens": {
+    "prompt_tokens": 881,
+    "completion_tokens": 180,
+    "total_tokens": 1061,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.918181419372559
+   }
+  },
+  {
+   "caso": "c046",
+   "tipo": "hecho",
+   "hecho": "La inflación porteña fue de 1,6% en noviembre",
+   "titulo": "La inflación en CABA fue del 1,6% en noviembre",
+   "hecho_modelo": "La inflación en CABA fue del 1,6% en noviembre",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 10.2,
+   "tokens": {
+    "prompt_tokens": 912,
+    "completion_tokens": 183,
+    "total_tokens": 1095,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.281818389892578
+   }
+  },
+  {
+   "caso": "c047",
+   "tipo": "hecho",
+   "hecho": "La AFA le reconoció a Belgrano un título de hace 40 años",
+   "titulo": "La AFA entregó a Belgrano un trofeo por un título de hace 40 años",
+   "hecho_modelo": "La AFA le entregó a Belgrano de Córdoba un trofeo por un título de hace 40 años",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 922,
+    "completion_tokens": 179,
+    "total_tokens": 1101,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.518179893493652
+   }
+  },
+  {
+   "caso": "c048",
+   "tipo": "hecho",
+   "hecho": "Por la ley de ludopatía, los clubes pierden sponsors de apuestas",
+   "titulo": "La Ley de Ludopatía prohíbe los sponsors de apuestas en los clubes",
+   "hecho_modelo": "La nueva Ley de Ludopatía prohíbe la publicidad y el patrocinio de plataformas de apuestas online",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 855,
+    "completion_tokens": 192,
+    "total_tokens": 1047,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.263633728027344
+   }
+  },
+  {
+   "caso": "c049",
+   "tipo": "hecho",
+   "hecho": "Argentina se clasificó a 16avos del Mundial Sub 17",
+   "titulo": "Argentina empató con Dinamarca y avanzó en el Mundial Sub 17",
+   "hecho_modelo": "Argentina empató 3-3 con Dinamarca y se clasificó a los dieciseisavos del Mundial Sub 17",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.2,
+   "tokens": {
+    "prompt_tokens": 1308,
+    "completion_tokens": 165,
+    "total_tokens": 1473,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.390907287597656
+   }
+  },
+  {
+   "caso": "c050",
+   "tipo": "hecho",
+   "hecho": "Palmeiras le ganó a Estudiantes y es campeón de la Libertadores",
+   "titulo": "Palmeiras venció a Estudiantes y ganó la Copa Libertadores",
+   "hecho_modelo": "Palmeiras venció a Estudiantes y se consagró campeón de la Copa Libertadores",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.6,
+   "tokens": {
+    "prompt_tokens": 924,
+    "completion_tokens": 150,
+    "total_tokens": 1074,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.4909086227417
+   }
+  },
+  {
+   "caso": "c051",
+   "tipo": "hecho",
+   "hecho": "River le ganó a Instituto; la patada a Driussi",
+   "titulo": "River venció a Instituto y clasificó a las semifinales",
+   "hecho_modelo": "River venció a Instituto en Córdoba y clasificó a las semifinales",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.3,
+   "tokens": {
+    "prompt_tokens": 1320,
+    "completion_tokens": 196,
+    "total_tokens": 1516,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 17.345455169677734
+   }
+  },
+  {
+   "caso": "c052",
+   "tipo": "servicio",
+   "hecho": "Fechas de la Recopa Sudamericana entre Boca y Palmeiras",
+   "titulo": "Boca y Palmeiras disputarán la Recopa Sudamericana",
+   "hecho_modelo": "Boca y Palmeiras disputarán la Recopa Sudamericana",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 163,
+    "total_tokens": 1230,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 12.39999771118164
+   }
+  },
+  {
+   "caso": "c053",
+   "tipo": "hecho",
+   "hecho": "Aimar descartó reemplazar a Scaloni en la Selección",
+   "titulo": "Pablo Aimar descartó reemplazar a Scaloni en la Selección Argentina",
+   "hecho_modelo": "Pablo Aimar descartó reemplazar a Lionel Scaloni en la Selección Argentina",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.1,
+   "tokens": {
+    "prompt_tokens": 981,
+    "completion_tokens": 133,
+    "total_tokens": 1114,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.79999828338623
+   }
+  },
+  {
+   "caso": "c054",
+   "tipo": "hecho",
+   "hecho": "Las ternas de los Premios Olimpia 2026: Messi, Paredes y Enzo Fernández",
+   "titulo": "Anunciaron las ternas de los nominados para los Premios Olimpia 2026",
+   "hecho_modelo": "Se confirmaron las ternas de los nominados para los Premios Olimpia 2026",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.8,
+   "tokens": {
+    "prompt_tokens": 989,
+    "completion_tokens": 158,
+    "total_tokens": 1147,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.299999237060547
+   }
+  },
+  {
+   "caso": "c055",
+   "tipo": "hecho",
+   "hecho": "Murió Palhinha, ídolo de San Pablo, en un accidente",
+   "titulo": "Murió Palhinha, ídolo del San Pablo, en un accidente de tránsito",
+   "hecho_modelo": "Murió Palhinha, ídolo del San Pablo y exjugador de la selección de Brasil, en un accidente de tránsito",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.9,
+   "tokens": {
+    "prompt_tokens": 881,
+    "completion_tokens": 174,
+    "total_tokens": 1055,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.754545211791992
+   }
+  },
+  {
+   "caso": "c056",
+   "tipo": "hecho",
+   "hecho": "Insultos a Milito en el homenaje a Blanco y Costas en la Legislatura",
+   "titulo": "Homenajearon a Gustavo Costas y Víctor Blanco en la Legislatura Porteña",
+   "hecho_modelo": "Gustavo Costas y Víctor Blanco fueron homenajeados en la Legislatura Porteña",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.6,
+   "tokens": {
+    "prompt_tokens": 990,
+    "completion_tokens": 148,
+    "total_tokens": 1138,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.29090690612793
+   }
+  },
+  {
+   "caso": "c057",
+   "tipo": "mezclado",
+   "hecho": "Mezcla: final de la Libertadores y Boca-Gimnasia",
+   "titulo": "Palmeiras ganó la Copa Libertadores ante Estudiantes",
+   "hecho_modelo": "Palmeiras ganó la final de la Copa Libertadores ante Estudiantes",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1398,
+    "completion_tokens": 150,
+    "total_tokens": 1548,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.054543495178223
+   }
+  },
+  {
+   "caso": "c058",
+   "tipo": "mezclado",
+   "hecho": "Mezcla: cuartos del Clausura y récords de Boca",
+   "titulo": "Boca venció a Gimnasia y clasificó a las semifinales del Torneo Clausura",
+   "hecho_modelo": "Boca venció a Gimnasia en el alargue y se clasificó a las semifinales del Torneo Clausura",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.7,
+   "tokens": {
+    "prompt_tokens": 1463,
+    "completion_tokens": 189,
+    "total_tokens": 1652,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 18.454544067382812
+   }
+  },
+  {
+   "caso": "c059",
+   "tipo": "hecho",
+   "hecho": "Boca goleó 3-0 a Platense y ganó la Copa Argentina",
+   "titulo": "Boca goleó a Platense y es campeón de la Copa Argentina",
+   "hecho_modelo": "Boca goleó a Platense por 3-0 y es campeón de la Copa Argentina",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.0,
+   "tokens": {
+    "prompt_tokens": 1377,
+    "completion_tokens": 171,
+    "total_tokens": 1548,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 17.18181800842285
+   }
+  },
+  {
+   "caso": "c060",
+   "tipo": "mezclado",
+   "hecho": "Mezcla: descensos en Brasil y freno a las SAD",
+   "titulo": "La Corte ratificó la cautelar que suspende las Sociedades Anónimas Deportivas",
+   "hecho_modelo": "La Corte Suprema ratificó la medida cautelar que suspende las Sociedades Anónimas Deportivas en el fútbol",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 1176,
+    "completion_tokens": 174,
+    "total_tokens": 1350,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.436363220214844
+   }
+  },
+  {
+   "caso": "c061",
+   "tipo": "hecho",
+   "hecho": "Martín Palermo dejó de ser el técnico de Platense",
+   "titulo": "Martín Palermo dejó de ser el técnico de Platense",
+   "hecho_modelo": "Martín Palermo dejó de ser el director técnico de Platense",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 868,
+    "completion_tokens": 140,
+    "total_tokens": 1008,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 9.963634490966797
+   }
+  },
+  {
+   "caso": "c062",
+   "tipo": "evolucion",
+   "hecho": "Argentina le ganó 4-2 a Croacia y está en cuartos del Mundial Sub 17",
+   "titulo": "Argentina clasificó a los cuartos de final del Mundial Sub-17",
+   "hecho_modelo": "La Selección Argentina Sub-17 avanzó a los cuartos de final del Mundial tras vencer a Croacia",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.7,
+   "tokens": {
+    "prompt_tokens": 1401,
+    "completion_tokens": 173,
+    "total_tokens": 1574,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 17.454544067382812
+   }
+  },
+  {
+   "caso": "c063",
+   "tipo": "sin_hecho",
+   "hecho": "Boca: Jagger Herrera y el plan de Arruabarrena",
+   "titulo": "Arruabarrena prepara el equipo de Boca para la final de Copa Argentina",
+   "hecho_modelo": "Arruabarrena define la formación de Boca para la final de la Copa Argentina ante Platense",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 29.5,
+   "tokens": {
+    "prompt_tokens": 909,
+    "completion_tokens": 174,
+    "total_tokens": 1083,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.009090423583984
+   }
+  },
+  {
+   "caso": "c064",
+   "tipo": "hecho",
+   "hecho": "La FIFA inhibió a San Lorenzo por una deuda con Nicolás Hernández",
+   "titulo": "La FIFA inhibió a San Lorenzo por una deuda con Nicolás Hernández",
+   "hecho_modelo": "La FIFA inhibió a San Lorenzo por una deuda con Nicolás Hernández",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.3,
+   "tokens": {
+    "prompt_tokens": 799,
+    "completion_tokens": 128,
+    "total_tokens": 927,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 10.754545211791992
+   }
+  },
+  {
+   "caso": "c065",
+   "tipo": "hecho",
+   "hecho": "Boca le ganó a Platense y es campeón de la Copa Argentina",
+   "titulo": "Boca goleó a Platense y es campeón de la Copa Argentina",
+   "hecho_modelo": "Boca se consagró campeón de la Copa Argentina tras golear a Platense",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.1,
+   "tokens": {
+    "prompt_tokens": 1484,
+    "completion_tokens": 162,
+    "total_tokens": 1646,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 16.16363525390625
+   }
+  },
+  {
+   "caso": "c066",
+   "tipo": "evolucion",
+   "hecho": "Guillermo Barros Schelotto dejó Vélez y se acerca a Racing",
+   "titulo": "Guillermo Barros Schelotto dejó de ser el entrenador de Vélez",
+   "hecho_modelo": "Guillermo Barros Schelotto dejó de ser el entrenador de Vélez",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.5,
+   "tokens": {
+    "prompt_tokens": 1388,
+    "completion_tokens": 176,
+    "total_tokens": 1564,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 17.418182373046875
+   }
+  },
+  {
+   "caso": "c067",
+   "tipo": "hecho",
+   "hecho": "Scaloni volvió a jugar con el Deportivo La Coruña y dijo que sueña con dirigirlo",
+   "titulo": "Lionel Scaloni confesó su deseo de dirigir al Deportivo La Coruña",
+   "hecho_modelo": "Lionel Scaloni volvió al Deportivo La Coruña y expresó su deseo de dirigir al club",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.7,
+   "tokens": {
+    "prompt_tokens": 892,
+    "completion_tokens": 163,
+    "total_tokens": 1055,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.554545402526855
+   }
+  },
+  {
+   "caso": "c068",
+   "tipo": "evolucion",
+   "hecho": "River y Rosario Central jugarán la final del Clausura",
+   "titulo": "Rosario Central venció a Boca y clasificó a la final del Torneo Clausura",
+   "hecho_modelo": "Rosario Central le ganó a Boca y se clasificó a la final del Torneo Clausura",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.8,
+   "tokens": {
+    "prompt_tokens": 1407,
+    "completion_tokens": 188,
+    "total_tokens": 1595,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 17.918182373046875
+   }
+  },
+  {
+   "caso": "c069",
+   "tipo": "evolucion",
+   "hecho": "Argentina quedó afuera del Mundial Sub 17 al perder por penales con España",
+   "titulo": "Argentina quedó fuera del Mundial Sub 17 tras perder ante España por penales",
+   "hecho_modelo": "Argentina perdió por penales ante España y quedó fuera del Mundial Sub 17",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.6,
+   "tokens": {
+    "prompt_tokens": 1452,
+    "completion_tokens": 167,
+    "total_tokens": 1619,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 16.00908851623535
+   }
+  },
+  {
+   "caso": "c070",
+   "tipo": "hecho",
+   "hecho": "La AFA postergó la Recopa de Campeones entre Boca, Estudiantes y Rosario Central",
+   "titulo": "La AFA postergó la Recopa de Campeones entre Boca, Estudiantes y Rosario Central",
+   "hecho_modelo": "La AFA postergó la Recopa de Campeones entre Boca, Estudiantes y Rosario Central",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.7,
+   "tokens": {
+    "prompt_tokens": 1043,
+    "completion_tokens": 181,
+    "total_tokens": 1224,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 12.672725677490234
+   }
+  },
+  {
+   "caso": "c071",
+   "tipo": "hecho",
+   "hecho": "Sebastián Saja dejó de ser el director deportivo de Racing",
+   "titulo": "Sebastián Saja renunció a la dirección deportiva de Racing",
+   "hecho_modelo": "Sebastián Saja renunció a su cargo de director deportivo en Racing",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1059,
+    "completion_tokens": 176,
+    "total_tokens": 1235,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 12.681816101074219
+   }
+  },
+  {
+   "caso": "c072",
+   "tipo": "evolucion",
+   "hecho": "Jensen Huang fue restituido como CEO de Nvidia y las acciones subieron",
+   "titulo": "Nvidia reincorporó a Jensen Huang como CEO y sus acciones subieron 30%",
+   "hecho_modelo": "Nvidia reincorporó a Jensen Huang como director ejecutivo y presidente",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.1,
+   "tokens": {
+    "prompt_tokens": 1490,
+    "completion_tokens": 202,
+    "total_tokens": 1692,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 19.05454444885254
+   }
+  },
+  {
+   "caso": "c073",
+   "tipo": "hecho",
+   "hecho": "Ucrania atacó buques rusos en una base naval de Libia",
+   "titulo": "Ucrania atacó buques rusos en la base naval de Bengasi",
+   "hecho_modelo": "Ucrania atacó buques rusos en una base naval de Libia",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.2,
+   "tokens": {
+    "prompt_tokens": 1170,
+    "completion_tokens": 180,
+    "total_tokens": 1350,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.545454025268555
+   }
+  },
+  {
+   "caso": "c074",
+   "tipo": "hecho",
+   "hecho": "María Corina Machado anticipó que Venezuela podría votar en 2027",
+   "titulo": "María Corina Machado prometió una transición sin rencor en su primer acto en Caracas",
+   "hecho_modelo": "María Corina Machado realizó su primer acto público en Caracas tras su regreso del exilio",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.6,
+   "tokens": {
+    "prompt_tokens": 910,
+    "completion_tokens": 210,
+    "total_tokens": 1120,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14
+   }
+  },
+  {
+   "caso": "c075",
+   "tipo": "mezclado",
+   "hecho": "Sismos en Los Ángeles, México y Guatemala",
+   "titulo": "Un sismo de magnitud 6,8 en Chiapas activó las alertas",
+   "hecho_modelo": "Un sismo de magnitud 6,8 en Chiapas activó las alertas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.4,
+   "tokens": {
+    "prompt_tokens": 934,
+    "completion_tokens": 147,
+    "total_tokens": 1081,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.5
+   }
+  },
+  {
+   "caso": "c076",
+   "tipo": "hecho",
+   "hecho": "El embajador Lamelas se reunió con Trump y pidió un nuevo encuentro con Milei",
+   "titulo": "Peter Lamelas se reunió con Trump para hablar de Javier Milei",
+   "hecho_modelo": "El embajador de Estados Unidos Peter Lamelas se reunió con Donald Trump para hablar de Javier Milei",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 1043,
+    "completion_tokens": 149,
+    "total_tokens": 1192,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.79999828338623
+   }
+  },
+  {
+   "caso": "c077",
+   "tipo": "hecho",
+   "hecho": "La ONU acusó a Israel de crímenes de guerra en el Líbano",
+   "titulo": "La ONU acusa a Israel de crímenes de guerra en el Líbano",
+   "hecho_modelo": "La ONU acusa a Israel de cometer crímenes de guerra en el Líbano",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.3,
+   "tokens": {
+    "prompt_tokens": 867,
+    "completion_tokens": 189,
+    "total_tokens": 1056,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.03636360168457
+   }
+  },
+  {
+   "caso": "c078",
+   "tipo": "hecho",
+   "hecho": "Lula eligió al banquero Luiz Carlos Trabuco como ministro de Hacienda",
+   "titulo": "Lula eligió a Luiz Carlos Trabuco como ministro de Economía de Brasil",
+   "hecho_modelo": "Lula eligió al banquero Luiz Carlos Trabuco como ministro de Economía",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1458,
+    "completion_tokens": 155,
+    "total_tokens": 1613,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.736360549926758
+   }
+  },
+  {
+   "caso": "c079",
+   "tipo": "hecho",
+   "hecho": "El Pentágono denunció que China probó un arma espacial contra satélites",
+   "titulo": "China probó un arma espacial capaz de atacar satélites",
+   "hecho_modelo": "China probó un arma espacial con capacidad para atacar satélites",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.0,
+   "tokens": {
+    "prompt_tokens": 848,
+    "completion_tokens": 153,
+    "total_tokens": 1001,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.881817817687988
+   }
+  },
+  {
+   "caso": "c080",
+   "tipo": "hecho",
+   "hecho": "Pedro Sánchez renunció como secretario general del PSOE tras la derrota",
+   "titulo": "Pedro Sánchez renunció como secretario general del PSOE tras la derrota electoral",
+   "hecho_modelo": "Pedro Sánchez renunció a su cargo como secretario general del PSOE",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.3,
+   "tokens": {
+    "prompt_tokens": 972,
+    "completion_tokens": 150,
+    "total_tokens": 1122,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.181816101074219
+   }
+  },
+  {
+   "caso": "c081",
+   "tipo": "hecho",
+   "hecho": "Multaron a 14 atletas franceses por dañar un sitio arqueológico en Chile",
+   "titulo": "Detuvieron a 14 atletas franceses por ingresar al Gigante de Tarapacá en Chile",
+   "hecho_modelo": "Detuvieron a 14 atletas franceses en Chile por ingresar a una zona arqueológica protegida",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: mult/50.000"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1084,
+    "completion_tokens": 165,
+    "total_tokens": 1249,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 12.609088897705078
+   }
+  },
+  {
+   "caso": "c082",
+   "tipo": "hecho",
+   "hecho": "Lula dijo que se cruza una línea roja con la flexibilización del Mercosur",
+   "titulo": "Lula da Silva criticó la estrategia de Milei en el Mercosur",
+   "hecho_modelo": "Lula da Silva criticó la estrategia de Milei sobre la flexibilización del Mercosur",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 830,
+    "completion_tokens": 155,
+    "total_tokens": 985,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.772727012634277
+   }
+  },
+  {
+   "caso": "c083",
+   "tipo": "hecho",
+   "hecho": "Mataron a golpes a un chef chino en el subte de Nueva York",
+   "titulo": "Asesinaron a un chef chino en el subte de Nueva York",
+   "hecho_modelo": "Asesinaron a golpes a un chef chino en el subte de Nueva York",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.3,
+   "tokens": {
+    "prompt_tokens": 952,
+    "completion_tokens": 175,
+    "total_tokens": 1127,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.42727279663086
+   }
+  },
+  {
+   "caso": "c084",
+   "tipo": "evolucion",
+   "hecho": "Escala la guerra en Ucrania: misil ruso contra un shopping de Kiev",
+   "titulo": "Marco Rubio advirtió que la guerra en Ucrania puede extenderse a la OTAN",
+   "hecho_modelo": "Marco Rubio advirtió que la guerra en Ucrania puede extenderse a países de la OTAN",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 6.1,
+   "tokens": {
+    "prompt_tokens": 1493,
+    "completion_tokens": 199,
+    "total_tokens": 1692,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 17.25454330444336
+   }
+  },
+  {
+   "caso": "c085",
+   "tipo": "mezclado",
+   "hecho": "Lula fue operado de cáncer de piel y está libre de la enfermedad (mezclado con Bolsonaro)",
+   "titulo": "Lula da Silva fue operado por un cáncer de piel en Brasil",
+   "hecho_modelo": "Lula da Silva fue operado por un cáncer de piel y recibió el alta",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.4,
+   "tokens": {
+    "prompt_tokens": 882,
+    "completion_tokens": 140,
+    "total_tokens": 1022,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.090907096862793
+   }
+  },
+  {
+   "caso": "c086",
+   "tipo": "hecho",
+   "hecho": "The Wall Street Journal respaldó a Grossi para conducir la ONU",
+   "titulo": "Rafael Grossi cayó al cuarto lugar en la carrera por la ONU",
+   "hecho_modelo": "Rafael Grossi cayó al cuarto lugar en la carrera por la Secretaría General de la ONU tras la décima votación",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: wall street journal/wsj/respald"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.6,
+   "tokens": {
+    "prompt_tokens": 989,
+    "completion_tokens": 192,
+    "total_tokens": 1181,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.227272033691406
+   }
+  },
+  {
+   "caso": "c087",
+   "tipo": "hecho",
+   "hecho": "Escándalo del Ueno Bank en Paraguay: detenida la esposa de Peña e imputado el expresidente",
+   "titulo": "Detienen e imputan a la esposa de Santiago Peña en Paraguay",
+   "hecho_modelo": "Detienen e imputan a la esposa del expresidente Santiago Peña en Paraguay",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.6,
+   "tokens": {
+    "prompt_tokens": 1403,
+    "completion_tokens": 180,
+    "total_tokens": 1583,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 17.66363525390625
+   }
+  },
+  {
+   "caso": "c088",
+   "tipo": "mezclado",
+   "hecho": "Delcy Rodríguez: la captura de Maduro fue el principio de la transformación",
+   "titulo": "Delcy Rodríguez calificó la captura de Maduro como el inicio de la transformación de Venezuela",
+   "hecho_modelo": "Delcy Rodríguez calificó la captura de Maduro como el inicio de la transformación de Venezuela",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 891,
+    "completion_tokens": 167,
+    "total_tokens": 1058,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.909089088439941
+   }
+  },
+  {
+   "caso": "c089",
+   "tipo": "servicio",
+   "hecho": "Día de la Virgen: miles de fieles peregrinaron a Luján",
+   "titulo": "Miles de fieles peregrinaron a Luján por el Día de la Virgen",
+   "hecho_modelo": "Miles de fieles peregrinaron a Luján para celebrar el Día de la Virgen",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.3,
+   "tokens": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 165,
+    "total_tokens": 1233,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 12.463634490966797
+   }
+  },
+  {
+   "caso": "c090",
+   "tipo": "hecho",
+   "hecho": "Delcy Rodríguez dijo que la captura de Maduro fue el principio de la transformación",
+   "titulo": "Delcy Rodríguez calificó la captura de Maduro como el inicio de una transformación",
+   "hecho_modelo": "La captura de Nicolás Maduro en Venezuela",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 863,
+    "completion_tokens": 141,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 9.945452690124512
+   }
+  },
+  {
+   "caso": "c091",
+   "tipo": "mezclado",
+   "hecho": "Una avioneta arrojó panfletos anticastristas sobre La Habana; el piloto reapareció",
+   "titulo": "Una avioneta arrojó panfletos contra el gobierno en La Habana",
+   "hecho_modelo": "Una avioneta sobrevoló La Habana y arrojó panfletos contra el gobierno de Cuba",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.4,
+   "tokens": {
+    "prompt_tokens": 1565,
+    "completion_tokens": 169,
+    "total_tokens": 1734,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 18.836362838745117
+   }
+  },
+  {
+   "caso": "c092",
+   "tipo": "hecho",
+   "hecho": "Mataron a tiros en la calle al alcalde de Río Bonito, Marcos Abrahao",
+   "titulo": "Asesinaron al alcalde Marcos Abrahao en Río de Janeiro",
+   "hecho_modelo": "Asesinato a tiros del alcalde Marcos Abrahao en la calle",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 6.2,
+   "tokens": {
+    "prompt_tokens": 937,
+    "completion_tokens": 134,
+    "total_tokens": 1071,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.427270889282227
+   }
+  },
+  {
+   "caso": "c093",
+   "tipo": "evolucion",
+   "hecho": "Gadi Eisenkot asumió como primer ministro de Israel y terminó la era Netanyahu",
+   "titulo": "Gadi Eisenkot anunció que tiene los votos para formar gobierno en Israel",
+   "hecho_modelo": "Gadi Eisenkot anunció que tiene los votos para formar gobierno y desplazar a Netanyahu",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: asum/primer ministro/nuevo"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.8,
+   "tokens": {
+    "prompt_tokens": 1453,
+    "completion_tokens": 220,
+    "total_tokens": 1673,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 19.209091186523438
+   }
+  },
+  {
+   "caso": "c094",
+   "tipo": "hecho",
+   "hecho": "La ultraderecha (AfD) gobernará un estado alemán por primera vez desde el nazismo",
+   "titulo": "La ultraderecha de AfD gobernará Sajonia-Anhalt por primera vez desde 1945",
+   "hecho_modelo": "El partido de ultraderecha AfD llegó al gobierno de un estado alemán por primera vez desde 1945",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 12.5,
+   "tokens": {
+    "prompt_tokens": 1341,
+    "completion_tokens": 175,
+    "total_tokens": 1516,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.218179702758789
+   }
+  },
+  {
+   "caso": "c095",
+   "tipo": "hecho",
+   "hecho": "El vestido de la venganza de Lady Di se subastó por un precio récord",
+   "titulo": "Subastaron el vestido de la venganza de Lady Di por un precio récord",
+   "hecho_modelo": "Subastaron el vestido de la venganza de Lady Di por un precio récord",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.2,
+   "tokens": {
+    "prompt_tokens": 1059,
+    "completion_tokens": 188,
+    "total_tokens": 1247,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 13.009088516235352
+   }
+  },
+  {
+   "caso": "c096",
+   "tipo": "hecho",
+   "hecho": "Un incendio en el principal centro de armas nucleares de Rusia dejó cinco muertos",
+   "titulo": "Un incendio en el centro de investigación nuclear de Rusia dejó cinco muertos",
+   "hecho_modelo": "Un incendio y explosión en el principal centro de investigación de armas nucleares de Rusia dejó cinco muertos",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.1,
+   "tokens": {
+    "prompt_tokens": 1194,
+    "completion_tokens": 167,
+    "total_tokens": 1361,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.409090042114258
+   }
+  },
+  {
+   "caso": "c097",
+   "tipo": "mezclado",
+   "hecho": "Interna del PJ (Quintela, Uñac, Capitanich) y Passalacqua por la reelección en Misiones",
+   "titulo": "Hugo Passalacqua confirmó su ruptura con Rovira y buscará la reelección en Misiones",
+   "hecho_modelo": "Hugo Passalacqua confirmó su ruptura con Carlos Rovira y que buscará la reelección en Misiones",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.5,
+   "tokens": {
+    "prompt_tokens": 1171,
+    "completion_tokens": 195,
+    "total_tokens": 1366,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 14.218179702758789
+   }
+  },
+  {
+   "caso": "c098",
+   "tipo": "hecho",
+   "hecho": "Críticas a Quirno tras el fallo del Tribunal del Mar por Malvinas",
+   "titulo": "El Tribunal del Mar rechazó las medidas provisionales pedidas por Argentina sobre Malvinas",
+   "hecho_modelo": "El Tribunal del Mar rechazó las medidas provisionales pedidas por Argentina sobre Malvinas",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: quirno/mayans"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.9,
+   "tokens": {
+    "prompt_tokens": 984,
+    "completion_tokens": 187,
+    "total_tokens": 1171,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.045454025268555
+   }
+  },
+  {
+   "caso": "c099",
+   "tipo": "evolucion",
+   "hecho": "La Facultad de Sociales de la UBA suspendió el homenaje a Mario Santucho",
+   "titulo": "La UBA suspendió el homenaje a Mario Santucho en la Facultad de Sociales",
+   "hecho_modelo": "La UBA suspendió el homenaje a Mario Santucho en la Facultad de Ciencias Sociales",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 12.1,
+   "tokens": {
+    "prompt_tokens": 1484,
+    "completion_tokens": 178,
+    "total_tokens": 1662,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 16.599998474121094
+   }
+  },
+  {
+   "caso": "c100",
+   "tipo": "mezclado",
+   "hecho": "Santa Cruz: venta de tierras frente al Perito Moreno y estancias de Báez",
+   "titulo": "Claudio Vidal habilitó la venta de tierras frente al Perito Moreno a un grupo árabe",
+   "hecho_modelo": "Claudio Vidal habilitó la venta de tierras frente al glaciar Perito Moreno a un grupo árabe",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1202,
+    "completion_tokens": 167,
+    "total_tokens": 1369,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.481818199157715
+   }
+  },
+  {
+   "caso": "c101",
+   "tipo": "evolucion",
+   "hecho": "Diputados convirtió en ley la reforma del Banco Central",
+   "titulo": "Diputados convirtió en ley la reforma de la Carta Orgánica del Banco Central",
+   "hecho_modelo": "Diputados convirtió en ley la reforma de la Carta Orgánica del Banco Central",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.7,
+   "tokens": {
+    "prompt_tokens": 1354,
+    "completion_tokens": 200,
+    "total_tokens": 1554,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 17.763635635375977
+   }
+  },
+  {
+   "caso": "c102",
+   "tipo": "hecho",
+   "hecho": "La Facultad de Sociales de la UBA suspendió el homenaje a Santucho",
+   "titulo": "La Facultad de Ciencias Sociales de la UBA suspendió el homenaje a Mario Santucho",
+   "hecho_modelo": "La Facultad de Ciencias Sociales de la UBA suspendió el homenaje a Mario Santucho",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.5,
+   "tokens": {
+    "prompt_tokens": 1520,
+    "completion_tokens": 203,
+    "total_tokens": 1723,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 19.35454559326172
+   }
+  },
+  {
+   "caso": "c103",
+   "tipo": "mezclado",
+   "hecho": "Santa Cruz: la Justicia le cedió a la provincia estancias de Báez (y Perito Moreno)",
+   "titulo": "Claudio Vidal habilitó la venta de tierras frente al Perito Moreno a un grupo árabe",
+   "hecho_modelo": "Claudio Vidal habilitó la venta de tierras frente al glaciar Perito Moreno a un grupo árabe",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.4,
+   "tokens": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 176,
+    "total_tokens": 1428,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 14.436361312866211
+   }
+  },
+  {
+   "caso": "c104",
+   "tipo": "evolucion",
+   "hecho": "El Gobierno insiste contra Sea Lion tras el fallo adverso del Tribunal del Mar",
+   "titulo": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas",
+   "hecho_modelo": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 9.6,
+   "tokens": {
+    "prompt_tokens": 1554,
+    "completion_tokens": 183,
+    "total_tokens": 1737,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 19.118181228637695
+   }
+  },
+  {
+   "caso": "c105",
+   "tipo": "hecho",
+   "hecho": "La Justicia rechazó otra vez quitarle la tobillera a Cristina Kirchner",
+   "titulo": "La Justicia rechazó que Cristina Kirchner deje de usar la tobillera electrónica",
+   "hecho_modelo": "La Justicia rechazó un pedido de Cristina Kirchner para quitarle la tobillera electrónica",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 911,
+    "completion_tokens": 154,
+    "total_tokens": 1065,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.736361503601074
+   }
+  },
+  {
+   "caso": "c106",
+   "tipo": "hecho",
+   "hecho": "El Gobierno reunió la mesa política para la agenda de extraordinarias, sin Santiago Caputo",
+   "titulo": "El Gobierno definió la agenda legislativa para las sesiones extraordinarias",
+   "hecho_modelo": "El Gobierno reunió a la mesa política para definir la agenda de las sesiones extraordinarias",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: mesa politica"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.8,
+   "tokens": {
+    "prompt_tokens": 1007,
+    "completion_tokens": 183,
+    "total_tokens": 1190,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.145454406738281
+   }
+  },
+  {
+   "caso": "c107",
+   "tipo": "evolucion",
+   "hecho": "Milei convocó por decreto a sesiones extraordinarias con Presupuesto, reforma electoral y Súper RIGI",
+   "titulo": "El Gobierno convocó a sesiones extraordinarias para tratar el Presupuesto y las PASO",
+   "hecho_modelo": "El Gobierno convocó a sesiones extraordinarias en el Congreso",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.5,
+   "tokens": {
+    "prompt_tokens": 1511,
+    "completion_tokens": 176,
+    "total_tokens": 1687,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 18.53636360168457
+   }
+  },
+  {
+   "caso": "c108",
+   "tipo": "hecho",
+   "hecho": "Diputados convirtió en ley la reforma del Banco Central",
+   "titulo": "Diputados convirtió en ley la reforma de la Carta Orgánica del Banco Central",
+   "hecho_modelo": "Diputados convirtió en ley la reforma de la Carta Orgánica del Banco Central",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 7.8,
+   "tokens": {
+    "prompt_tokens": 1172,
+    "completion_tokens": 245,
+    "total_tokens": 1417,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.590907096862793
+   }
+  },
+  {
+   "caso": "c109",
+   "tipo": "evolucion",
+   "hecho": "La Procuración dictaminó que la Corte no debe intervenir en la reelección de Jaldo",
+   "titulo": "Gildo Insfrán rechazó ante la Corte el planteo para impedir su noveno mandato",
+   "hecho_modelo": "Gildo Insfrán rechazó ante la Corte Suprema el planteo de la oposición para impedir su noveno mandato en Formosa",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.4,
+   "tokens": {
+    "prompt_tokens": 1195,
+    "completion_tokens": 204,
+    "total_tokens": 1399,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.42727279663086
+   }
+  },
+  {
+   "caso": "c110",
+   "tipo": "evolucion",
+   "hecho": "Macri presentó su documental con Karina Milei y se relanzó la alianza LLA-PRO",
+   "titulo": "Mauricio Macri presentó su documental en La Rural",
+   "hecho_modelo": "Mauricio Macri presentó su documental en La Rural",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.3,
+   "tokens": {
+    "prompt_tokens": 1449,
+    "completion_tokens": 137,
+    "total_tokens": 1586,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.163634300231934
+   }
+  },
+  {
+   "caso": "c111",
+   "tipo": "evolucion",
+   "hecho": "El piloto británico del vuelo a Malvinas negó haber violado el espacio aéreo",
+   "titulo": "El Gobierno denunció un vuelo no autorizado entre Punta Arenas y Malvinas",
+   "hecho_modelo": "El Gobierno denunció un vuelo no autorizado entre Punta Arenas y las Islas Malvinas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1527,
+    "completion_tokens": 178,
+    "total_tokens": 1705,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 16.990907669067383
+   }
+  },
+  {
+   "caso": "c112",
+   "tipo": "hecho",
+   "hecho": "Identificaron en La Perla los restos de René Salamanca y otros desaparecidos",
+   "titulo": "Identificaron los restos de René Salamanca y otros desaparecidos en La Perla",
+   "hecho_modelo": "Identificación de los restos de René Salamanca y otros desaparecidos en La Perla",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.5,
+   "tokens": {
+    "prompt_tokens": 928,
+    "completion_tokens": 151,
+    "total_tokens": 1079,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.554544448852539
+   }
+  },
+  {
+   "caso": "c113",
+   "tipo": "hecho",
+   "hecho": "Convocatoria a extraordinarias y mega sesión en Diputados por reforma electoral y Malvinas",
+   "titulo": "El Gobierno convocó a sesiones extraordinarias en el Congreso para diciembre",
+   "hecho_modelo": "El Gobierno convocó a sesiones extraordinarias en el Congreso",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.4,
+   "tokens": {
+    "prompt_tokens": 1403,
+    "completion_tokens": 151,
+    "total_tokens": 1554,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.872726440429688
+   }
+  },
+  {
+   "caso": "c114",
+   "tipo": "evolucion",
+   "hecho": "Martín Menem fue reelecto presidente de Diputados",
+   "titulo": "Martín Menem fue reelecto como presidente de la Cámara de Diputados",
+   "hecho_modelo": "Martín Menem fue reelecto como presidente de la Cámara de Diputados",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.3,
+   "tokens": {
+    "prompt_tokens": 1400,
+    "completion_tokens": 183,
+    "total_tokens": 1583,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 17.718181610107422
+   }
+  },
+  {
+   "caso": "c115",
+   "tipo": "hecho",
+   "hecho": "Un supermercado británico abrió en Malvinas con un homenaje a Thatcher",
+   "titulo": "La cadena Iceland abrió su primer supermercado en las Islas Malvinas",
+   "hecho_modelo": "La cadena de supermercados británica Iceland abrió su primer local en las Islas Malvinas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 917,
+    "completion_tokens": 164,
+    "total_tokens": 1081,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.063634872436523
+   }
+  },
+  {
+   "caso": "c116",
+   "tipo": "hecho",
+   "hecho": "Crisis en la cumbre del Mercosur: Milei desafió los vetos y Lula negociará por su cuenta",
+   "titulo": "Milei asumió la presidencia del Mercosur en una cumbre tensa en Montevideo",
+   "hecho_modelo": "Javier Milei asumió la presidencia pro tempore del Mercosur en una cumbre marcada por la tensión con Lula",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.6,
+   "tokens": {
+    "prompt_tokens": 1227,
+    "completion_tokens": 179,
+    "total_tokens": 1406,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.03636360168457
+   }
+  },
+  {
+   "caso": "c117",
+   "tipo": "evolucion",
+   "hecho": "Los senadores cobrarán $13 millones y crece el reclamo de los diputados",
+   "titulo": "Diputados reclamaron aumentar sus dietas para equipararlas con las del Senado",
+   "hecho_modelo": "Diputados reclamaron un aumento de sus dietas para equipararlas con las del Senado",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.6,
+   "tokens": {
+    "prompt_tokens": 1445,
+    "completion_tokens": 185,
+    "total_tokens": 1630,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 18.18181800842285
+   }
+  },
+  {
+   "caso": "c118",
+   "tipo": "hecho",
+   "hecho": "Murió Roberto Salvarezza, exministro de Ciencia",
+   "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y ex titular del Conicet",
+   "hecho_modelo": "Murió Roberto Salvarezza, exministro de Ciencia y Tecnología de la Nación",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.2,
+   "tokens": {
+    "prompt_tokens": 972,
+    "completion_tokens": 149,
+    "total_tokens": 1121,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.899999618530273
+   }
+  },
+  {
+   "caso": "c119",
+   "tipo": "evolucion",
+   "hecho": "Milei lanzó la campaña en Rosario con la juventud libertaria y atacó al kirchnerismo",
+   "titulo": "Javier Milei encabezó un acto de la juventud libertaria en Rosario",
+   "hecho_modelo": "Javier Milei encabezó un acto con la juventud de La Libertad Avanza en Rosario",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.0,
+   "tokens": {
+    "prompt_tokens": 1247,
+    "completion_tokens": 156,
+    "total_tokens": 1403,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.59090805053711
+   }
+  },
+  {
+   "caso": "c120",
+   "tipo": "evolucion",
+   "hecho": "La CGT respaldó el informe de pobreza de la UCA frente a los ataques del Gobierno",
+   "titulo": "La UCA informó que la pobreza afecta al 38% de los argentinos",
+   "hecho_modelo": "La UCA informó que la pobreza afecta al 38% de los argentinos y el Gobierno cuestionó el dato",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 5.3,
+   "tokens": {
+    "prompt_tokens": 1528,
+    "completion_tokens": 213,
+    "total_tokens": 1741,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 17.954544067382812
+   }
+  },
+  {
+   "caso": "c121",
+   "tipo": "evolucion",
+   "hecho": "Apartaron a la jueza Ledesma de la causa $LIBRA; la reemplaza Hornos",
+   "titulo": "Casación apartó a la jueza Ángela Ledesma de la causa LIBRA",
+   "hecho_modelo": "La Cámara Federal de Casación Penal apartó a la jueza Ángela Ledesma de la causa LIBRA",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.1,
+   "tokens": {
+    "prompt_tokens": 1109,
+    "completion_tokens": 134,
+    "total_tokens": 1243,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.990907669067383
+   }
+  },
+  {
+   "caso": "c122",
+   "tipo": "hecho",
+   "hecho": "La Corte Suprema tomó la causa contra la reelección de Jaldo en Tucumán",
+   "titulo": "La Procuración dictaminó que la Corte no es competente para decidir sobre la reelección de Jaldo",
+   "hecho_modelo": "La Procuración dictaminó que la Corte Suprema no es competente para intervenir en el caso por la reelección de Osvaldo Jaldo en Tucumán",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.2,
+   "tokens": {
+    "prompt_tokens": 1102,
+    "completion_tokens": 179,
+    "total_tokens": 1281,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.899999618530273
+   }
+  },
+  {
+   "caso": "c123",
+   "tipo": "hecho",
+   "hecho": "Martín Menem fue reelecto presidente de Diputados",
+   "titulo": "Martín Menem fue reelecto como presidente de la Cámara de Diputados",
+   "hecho_modelo": "Martín Menem fue reelecto como presidente de la Cámara de Diputados",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.1,
+   "tokens": {
+    "prompt_tokens": 1338,
+    "completion_tokens": 184,
+    "total_tokens": 1522,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 15.436361312866211
+   }
+  },
+  {
+   "caso": "c124",
+   "tipo": "hecho",
+   "hecho": "Milei lanzó en Rosario su campaña con la juventud libertaria",
+   "titulo": "Javier Milei encabezó un acto de la juventud libertaria en Rosario",
+   "hecho_modelo": "Javier Milei encabezó un acto con la juventud de La Libertad Avanza en Rosario",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.9,
+   "tokens": {
+    "prompt_tokens": 1366,
+    "completion_tokens": 161,
+    "total_tokens": 1527,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.80908966064453
+   }
+  },
+  {
+   "caso": "c125",
+   "tipo": "hecho",
+   "hecho": "Un intendente radical caminó 400 km hasta La Plata para lanzarse a gobernador",
+   "titulo": "Franco Flexas caminó hasta La Plata para lanzar su candidatura a gobernador",
+   "hecho_modelo": "El intendente Franco Flexas caminó hasta La Plata para lanzar su candidatura a gobernador",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.5,
+   "tokens": {
+    "prompt_tokens": 987,
+    "completion_tokens": 166,
+    "total_tokens": 1153,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.5
+   }
+  },
+  {
+   "caso": "c126",
+   "tipo": "hecho",
+   "hecho": "Los senadores cobrarán $13 millones y crece la brecha con los diputados",
+   "titulo": "Diputados reclamaron aumentar sus dietas para equipararlas con las del Senado",
+   "hecho_modelo": "Diputados reclamaron un aumento de sus dietas para equipararlas con las del Senado",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 9.1,
+   "tokens": {
+    "prompt_tokens": 1445,
+    "completion_tokens": 189,
+    "total_tokens": 1634,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 18.290908813476562
+   }
+  },
+  {
+   "caso": "c127",
+   "tipo": "hecho",
+   "hecho": "El piloto del vuelo a Malvinas negó haber violado el espacio aéreo; Chile desmintió a Milei",
+   "titulo": "Chile desmiente al Gobierno por un vuelo británico hacia Malvinas",
+   "hecho_modelo": "Disputa entre el Gobierno argentino y Chile por un vuelo británico a Malvinas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.6,
+   "tokens": {
+    "prompt_tokens": 985,
+    "completion_tokens": 184,
+    "total_tokens": 1169,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.972726821899414
+   }
+  },
+  {
+   "caso": "c128",
+   "tipo": "hecho",
+   "hecho": "Macri presentó su documental junto a Karina Milei y Bullrich",
+   "titulo": "Mauricio Macri presentó su documental junto a Karina Milei y Patricia Bullrich",
+   "hecho_modelo": "Mauricio Macri presentó su documental junto a Karina Milei y Patricia Bullrich",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1027,
+    "completion_tokens": 177,
+    "total_tokens": 1204,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 12.418180465698242
+   }
+  },
+  {
+   "caso": "c129",
+   "tipo": "hecho",
+   "hecho": "Milei hará un acto en el Banco Central por la nueva Carta Orgánica",
+   "titulo": "Javier Milei encabezará un acto en el Banco Central por la nueva Carta Orgánica",
+   "hecho_modelo": "Javier Milei encabezará un acto en el Banco Central para presentar la nueva Carta Orgánica",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.7,
+   "tokens": {
+    "prompt_tokens": 946,
+    "completion_tokens": 183,
+    "total_tokens": 1129,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.845453262329102
+   }
+  },
+  {
+   "caso": "c130",
+   "tipo": "hecho",
+   "hecho": "Milei volvió a atacar a Salvia y a la UCA por el informe de pobreza",
+   "titulo": "Milei criticó a la UCA por el informe de pobreza",
+   "hecho_modelo": "Javier Milei criticó a la UCA y a Agustín Salvia por el informe de pobreza",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.7,
+   "tokens": {
+    "prompt_tokens": 959,
+    "completion_tokens": 147,
+    "total_tokens": 1106,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.727272033691406
+   }
+  },
+  {
+   "caso": "c131",
+   "tipo": "hecho",
+   "hecho": "Más de 3.000 investigadores respaldaron a Salvia tras los ataques de Milei",
+   "titulo": "Milei atacó al director del Observatorio de la UCA por el dato de pobreza",
+   "hecho_modelo": "Milei calificó de delincuente al jefe del Observatorio de la UCA por la medición de pobreza",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 1547,
+    "completion_tokens": 226,
+    "total_tokens": 1773,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 20.227272033691406
+   }
+  },
+  {
+   "caso": "c132",
+   "tipo": "hecho",
+   "hecho": "Milei quitó el cartel de entrada del Banco Central en un acto contra el kirchnerismo",
+   "titulo": "Milei celebró la reforma de la Carta Orgánica del Banco Central",
+   "hecho_modelo": "Javier Milei celebró la reforma de la Carta Orgánica del Banco Central",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: cartel/placa/quit"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1464,
+    "completion_tokens": 168,
+    "total_tokens": 1632,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 16.14545249938965
+   }
+  },
+  {
+   "caso": "c133",
+   "tipo": "hecho",
+   "hecho": "Apartaron a la jueza Ledesma de la causa $LIBRA",
+   "titulo": "Casación apartó a la jueza Ángela Ledesma de la causa LIBRA",
+   "hecho_modelo": "La Cámara Federal de Casación Penal apartó a la jueza Ángela Ledesma de la causa LIBRA",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.5,
+   "tokens": {
+    "prompt_tokens": 1109,
+    "completion_tokens": 149,
+    "total_tokens": 1258,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.145454406738281
+   }
+  },
+  {
+   "caso": "c134",
+   "tipo": "hecho",
+   "hecho": "El Gobierno denunciará a directivos de petroleras que operan en Malvinas",
+   "titulo": "El Gobierno sancionará a cuatro empresas por explotar hidrocarburos en Malvinas",
+   "hecho_modelo": "El Gobierno sancionará a cuatro empresas por explotar hidrocarburos en Malvinas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.6,
+   "tokens": {
+    "prompt_tokens": 910,
+    "completion_tokens": 154,
+    "total_tokens": 1064,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.472726821899414
+   }
+  },
+  {
+   "caso": "c135",
+   "tipo": "mezclado",
+   "hecho": "Interna libertaria: La Misa del Gordo Dan y las Fuerzas del Cielo en el acto del BCRA",
+   "titulo": "Milei celebró la reforma de la Carta Orgánica del Banco Central",
+   "hecho_modelo": "Javier Milei celebró la reforma de la Carta Orgánica del Banco Central",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.3,
+   "tokens": {
+    "prompt_tokens": 1514,
+    "completion_tokens": 182,
+    "total_tokens": 1696,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 16.981815338134766
+   }
+  },
+  {
+   "caso": "c136",
+   "tipo": "hecho",
+   "hecho": "Macri dijo que el acuerdo con La Libertad Avanza está en stand by",
+   "titulo": "Mauricio Macri puso en duda el acuerdo con La Libertad Avanza",
+   "hecho_modelo": "Mauricio Macri puso en duda el acuerdo electoral con La Libertad Avanza",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.4,
+   "tokens": {
+    "prompt_tokens": 942,
+    "completion_tokens": 154,
+    "total_tokens": 1096,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.018179893493652
+   }
+  },
+  {
+   "caso": "c137",
+   "tipo": "hecho",
+   "hecho": "Murió un funcionario del PAMI de Santa Cruz investigado por coimas",
+   "titulo": "Murió un funcionario del PAMI de Santa Cruz tras caer de un sexto piso",
+   "hecho_modelo": "Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz, tras caer de un sexto piso",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1277,
+    "completion_tokens": 154,
+    "total_tokens": 1431,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 15.809090614318848
+   }
+  },
+  {
+   "caso": "c138",
+   "tipo": "evolucion",
+   "hecho": "Salvia dijo que no renunciará y la UCA define su caso tras la presión de Milei",
+   "titulo": "El Gobierno cuestionó la medición de pobreza de la UCA",
+   "hecho_modelo": "El Gobierno cuestionó la medición de pobreza de la UCA",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.9,
+   "tokens": {
+    "prompt_tokens": 1523,
+    "completion_tokens": 219,
+    "total_tokens": 1742,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 18.072725296020508
+   }
+  },
+  {
+   "caso": "c139",
+   "tipo": "mezclado",
+   "hecho": "Paro y marcha universitaria por el financiamiento en el Presupuesto 2027 (y paro bancario en el Santander)",
+   "titulo": "Universitarios realizarán un paro y marcharán al Congreso por el Presupuesto 2027",
+   "hecho_modelo": "Paro universitario y movilización al Congreso contra el Presupuesto 2027",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 2.7,
+   "tokens": {
+    "prompt_tokens": 1095,
+    "completion_tokens": 168,
+    "total_tokens": 1263,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.53636360168457
+   }
+  },
+  {
+   "caso": "c140",
+   "tipo": "hecho",
+   "hecho": "Conflicto en el Garrahan por despidos y sanciones a trabajadores",
+   "titulo": "ATE convocó a una movilización en el Garrahan por despidos y suspensiones",
+   "hecho_modelo": "ATE convocó a una movilización en el Hospital Garrahan por despidos y suspensiones",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.3,
+   "tokens": {
+    "prompt_tokens": 1047,
+    "completion_tokens": 179,
+    "total_tokens": 1226,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 14.399999618530273
+   }
+  },
+  {
+   "caso": "c141",
+   "tipo": "hecho",
+   "hecho": "La UTA cerró un acuerdo salarial y se descartó el paro de colectivos",
+   "titulo": "La UTA acordó un aumento salarial para choferes del AMBA",
+   "hecho_modelo": "La UTA acordó un aumento salarial para los choferes de colectivos del AMBA",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.7,
+   "tokens": {
+    "prompt_tokens": 977,
+    "completion_tokens": 157,
+    "total_tokens": 1134,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.163636207580566
+   }
+  },
+  {
+   "caso": "c142",
+   "tipo": "hecho",
+   "hecho": "La Justicia prorrogó por 180 días la intervención de la UOM",
+   "titulo": "La Justicia prorrogó por 180 días la intervención de la UOM",
+   "hecho_modelo": "La Justicia prorrogó por 180 días la intervención de la UOM",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.7,
+   "tokens": {
+    "prompt_tokens": 802,
+    "completion_tokens": 161,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.681818008422852
+   }
+  },
+  {
+   "caso": "c143",
+   "tipo": "hecho",
+   "hecho": "Los farmacéuticos presentaron un amparo contra la desregulación de productos biomédicos",
+   "titulo": "Farmacéuticos presentaron un amparo contra la desregulación de productos biomédicos",
+   "hecho_modelo": "Farmacéuticos presentaron un amparo contra la desregulación de la dirección técnica de empresas biomédicas",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.6,
+   "tokens": {
+    "prompt_tokens": 840,
+    "completion_tokens": 170,
+    "total_tokens": 1010,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.527271270751953
+   }
+  },
+  {
+   "caso": "c144",
+   "tipo": "hecho",
+   "hecho": "La CGT marchó por la crisis de las obras sociales",
+   "titulo": "La CGT marchó por la crisis de las obras sociales",
+   "hecho_modelo": "La CGT marchó para reclamar por la crisis de las obras sociales",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.0,
+   "tokens": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 164,
+    "total_tokens": 1181,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 11.972724914550781
+   }
+  },
+  {
+   "caso": "c145",
+   "tipo": "hecho",
+   "hecho": "El Gobierno exigió a las universidades garantizar los exámenes finales pese al paro",
+   "titulo": "El Gobierno exige garantizar los exámenes finales ante el paro docente",
+   "hecho_modelo": "El Gobierno exige a las universidades garantizar los exámenes finales ante el paro docente",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.8,
+   "tokens": {
+    "prompt_tokens": 885,
+    "completion_tokens": 160,
+    "total_tokens": 1045,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.409090042114258
+   }
+  },
+  {
+   "caso": "c146",
+   "tipo": "hecho",
+   "hecho": "ATE-ANAC profundiza los paros en los aeropuertos en diciembre",
+   "titulo": "ATE-ANAC inicia un plan de lucha en los aeropuertos durante diciembre",
+   "hecho_modelo": "ATE-ANAC inicia un plan de lucha con paros en los aeropuertos del país",
+   "cumple": false,
+   "cumple_ficha": false,
+   "motivos_ficha": [
+    "falta: paro/medida/demora"
+   ],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.1,
+   "tokens": {
+    "prompt_tokens": 813,
+    "completion_tokens": 167,
+    "total_tokens": 980,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.945453643798828
+   }
+  },
+  {
+   "caso": "c147",
+   "tipo": "hecho",
+   "hecho": "La CGT respaldó el informe de pobreza de la UCA",
+   "titulo": "El Gobierno cuestionó el informe de pobreza de la UCA por un error técnico",
+   "hecho_modelo": "El Gobierno cuestionó el informe de pobreza de la UCA por un error técnico",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.9,
+   "tokens": {
+    "prompt_tokens": 756,
+    "completion_tokens": 143,
+    "total_tokens": 899,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 10.772727012634277
+   }
+  },
+  {
+   "caso": "c148",
+   "tipo": "hecho",
+   "hecho": "ATE homenajeará a Mario Santucho tras la suspensión del acto en la UBA",
+   "titulo": "ATE Capital homenajeará a Mario Santucho tras la suspensión del acto en la UBA",
+   "hecho_modelo": "ATE Capital realizará un homenaje a Mario Santucho tras la suspensión del acto en la UBA",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 3.6,
+   "tokens": {
+    "prompt_tokens": 925,
+    "completion_tokens": 155,
+    "total_tokens": 1080,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 12.636363983154297
+   }
+  },
+  {
+   "caso": "c149",
+   "tipo": "hecho",
+   "hecho": "Denunciaron a Catalano, Bregman y Santucho hijo por el homenaje en ATE",
+   "titulo": "Denuncian a Daniel Catalano, Myriam Bregman y al hijo de Mario Santucho por homenaje de ATE",
+   "hecho_modelo": "Denuncian penalmente a Daniel Catalano, Myriam Bregman y al hijo de Mario Santucho por un homenaje de ATE",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 4.7,
+   "tokens": {
+    "prompt_tokens": 882,
+    "completion_tokens": 169,
+    "total_tokens": 1051,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "neurons": 10.881816864013672
+   }
+  },
+  {
+   "caso": "c150",
+   "tipo": "hecho",
+   "hecho": "La Justicia intervino la UATRE y apartó a Voytenco",
+   "titulo": "La Justicia intervino UATRE y desplazó a José Voytenco",
+   "hecho_modelo": "La Justicia intervino el sindicato UATRE y desplazó a su secretario general José Voytenco",
+   "cumple": true,
+   "cumple_ficha": true,
+   "motivos_ficha": [],
+   "control_ok": true,
+   "motivos_control": [],
+   "inventado": false,
+   "segundos": 1.3,
+   "tokens": {
+    "prompt_tokens": 1007,
+    "completion_tokens": 166,
+    "total_tokens": 1173,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 13.681818008422852
+   }
+  }
+ ]
+}
