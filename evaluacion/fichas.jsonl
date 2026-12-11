@@ -4,7 +4,7 @@
 {"c": "c004", "t": "mezclado", "h": "Problemas en la línea D y el Premetro; el Mitre cierra el fin de semana largo", "d": [["linea d", "subte", "premetro", "mitre"], ["interrump", "sin servicio", "cerr", "no funcion", "problema", "normaliz", "falla"]], "n": []}
 {"c": "c005", "t": "hecho", "h": "Llegan coches nuevos de China para las líneas A y C del subte", "d": [["a y c", "linea a", "linea c"], ["coche", "vagon", "formacion", "flota"]], "n": []}
 {"c": "c006", "t": "hecho", "h": "La sudestada inundó zonas de Tigre, Quilmes y Avellaneda", "d": [["sudestada", "crecida", "rio de la plata"], ["inund", "costanera", "agua"]], "n": []}
-{"c": "c007", "t": "hecho", "h": "Filas de cuadras por una búsqueda de 42 empleos en un restaurante porteño", "d": [["fila"], ["empleo", "trabajo", "puesto", "vacante", "busqueda laboral"]], "n": []}
+{"c": "c007", "t": "hecho", "h": "Filas de cuadras por una búsqueda de 42 empleos en un restaurante porteño", "d": [["fila"], ["empleo", "trabaj", "puesto", "vacante", "busqueda laboral"]], "n": []}
 {"c": "c008", "t": "hecho", "h": "La Ciudad reduce ABL y patentes desde enero (y plan de regularización de deudas)", "d": [["abl", "patente"], ["reduc", "baj", "descuent", "regulariz", "deuda"]], "n": []}
 {"c": "c009", "t": "servicio", "h": "Calendario escolar porteño: fin de clases 2026 e inicio 2027", "d": [["clases"], ["caba", "ciudad", "porten", "buenos aires"]], "n": []}
 {"c": "c010", "t": "hecho", "h": "La Ciudad reglamentó la Capacidad Constructiva Adicional para desarrollar el sur", "d": [["capacidad constructiva", "herramienta", "metros"], ["sur", "reglament", "desarroll"]], "n": []}
