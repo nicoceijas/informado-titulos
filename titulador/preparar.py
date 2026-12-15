@@ -95,7 +95,7 @@ def _fecha(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
-def preparar(historia, max_centrales=8, max_otras=4):   # 15/12, rama corta: 4 «otras» en lugar de 10
+def preparar(historia, max_centrales=8, max_otras=10):   # 15/12, variante B: vuelven las 10 «otras»
     notas = historia["notas"]
     docs = list(nlp().pipe(n["titulo"] for n in notas))
     diarios_por_nombre = defaultdict(set)
