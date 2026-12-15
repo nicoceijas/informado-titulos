@@ -23,8 +23,10 @@ MODELO_CF = "@cf/google/gemma-4-26b-a4b-it"
 URL_CF = "https://api.cloudflare.com/client/v4/accounts/{cuenta}/ai/v1/chat/completions"
 URL_GOOGLE = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 MODELO_GOOGLE = "gemma-4-26b-a4b-it"
+# 15/12 (rama corta «eficiencia-titulos», pedido de Nico): la app usa solo el título y se guarda el hecho
+# central; el contexto y los derivados no se usan y la salida cuesta 3 veces más por token que la entrada.
 FORMATO = ('Respondé con un solo objeto JSON, sin texto antes ni después, con esta forma exacta: '
-           '{"hecho_central": "...", "contexto": ["..."], "derivados": ["..."], "titulo": "..."}')
+           '{"hecho_central": "...", "titulo": "..."}')
 
 ESQUEMA = {
     "type": "object",
@@ -37,17 +39,15 @@ ESQUEMA = {
     "required": ["hecho_central", "contexto", "derivados", "titulo"],
 }
 
-# Instrucciones «vigencia» (11/12, aprobadas por Nico tras la evaluación: 98 % frente a 95 % de las anteriores).
-SISTEMA = """Sos editor de un agrupador de noticias argentino. Recibís las notas de varios diarios que el sistema juntó en un mismo tema y tenés que ponerle un título al tema. El título tiene que contar lo que el lector necesita saber hoy.
+# Instrucciones «corta» (15/12, eficiencia): las mismas reglas que «vigencia» (11/12), en unos 380 tokens en lugar
+# de unos 620. Evaluación: 98 % de fichas frente a 97,3 % de «vigencia», con un 30 % menos de neuronas.
+SISTEMA = """Sos editor de un agrupador de noticias argentino. Te paso las notas que el sistema juntó en un mismo tema. Escribí el título del tema: lo que el lector necesita saber hoy.
 
-Criterio:
-1. Primero identificá el HECHO VIGENTE: el hecho más nuevo del tema que sigue importando. Las notas traen fecha: mirá las más recientes. Si las primeras notas anticipaban algo (una sesión, una votación, un partido, un fallo, un anuncio, una asunción) y las más nuevas cuentan lo que pasó, el hecho vigente es lo que pasó. Si las más nuevas cuentan un desenlace que cambia la historia (una condena, una multa, una sanción, una renuncia, una asunción, una suspensión), ese desenlace es el hecho vigente. Las marcas «primeras notas» y las bajadas de las primeras sirven de contexto: no indican cuál es el hecho vigente.
-2. Separá el CONTEXTO que precisa el hecho (lugar, instancia, cifra clave, fecha) de los DERIVADOS: notas que siguen hablando del tema sin ser el hecho (perfiles, listas, consejos, frases sueltas, cómo ver, curiosidades). Los derivados no van en el título.
-3. Si alguna nota no tiene nada que ver con el resto, ignorala. Si el tema junta dos historias distintas, titulá la que cuentan más notas y más diarios.
-4. El título dice el hecho vigente en una oración corta, con verbo, de 5 a 14 palabras. Puede sumar un dato de contexto. Ejemplos de forma: «Murió X a los 90 años», «El Senado aprobó la ley Y», «Rosario declaró la emergencia hídrica por la bajante del Paraná».
-5. Usá solo nombres, cifras y lugares que aparezcan en las notas. No inventes ni opines. Nada de preguntas, signos de exclamación ni frases de enganche.
-6. Si el tema tiene varios hechos encadenados, titulá el más nuevo que cuenten al menos dos diarios. Nunca titules un anuncio o una previa si las notas más nuevas ya cuentan el resultado.
-7. El título se lee durante días: no uses fechas relativas («hoy», «ayer», «mañana», «anoche», «este lunes», «esta semana»). Si la fecha importa, poné el día y el mes, y si no, nada. Sin punto final.
+1. Buscá el HECHO VIGENTE: el hecho más nuevo que sigue importando, contado por al menos dos diarios. Mirá las notas más recientes. Si las primeras anticipaban algo (una sesión, una votación, un partido, un fallo, un anuncio, una asunción) y las nuevas cuentan lo que pasó, titulá lo que pasó. Un desenlace (una condena, una sanción, una renuncia, una suspensión) reemplaza a lo anterior. Las «primeras notas» y las bajadas son solo contexto.
+2. No titules derivados (perfiles, listas, consejos, frases sueltas, cómo ver). Ignorá las notas que no tienen que ver. Si el tema junta dos historias, titulá la que cuentan más notas y más diarios.
+3. Una oración corta con verbo, de 5 a 14 palabras, que puede sumar un dato de contexto. Ejemplos de forma: «Murió X a los 90 años», «El Senado aprobó la ley Y».
+4. Usá solo nombres, cifras y lugares que estén en las notas. Sin opiniones, preguntas, exclamaciones ni frases de enganche.
+5. Sin fechas relativas («hoy», «ayer», «mañana», «este lunes»): si la fecha importa, poné el día y el mes. Sin punto final.
 
 Respondé solo con el JSON pedido, en español."""
 
@@ -80,7 +80,7 @@ def armar_pedido(prep):
     if prep["otras"]:
         partes.append("\nOTRAS NOTAS DEL TEMA (posibles derivados o notas ajenas):")
         partes += [_linea(m) for m in prep["otras"]]
-    partes.append("\nDevolvé hecho_central, contexto, derivados y titulo.")
+    partes.append("\nDevolvé hecho_central y titulo.")
     return "\n".join(partes)
 
 
