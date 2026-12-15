@@ -23,8 +23,10 @@ MODELO_CF = "@cf/google/gemma-4-26b-a4b-it"
 URL_CF = "https://api.cloudflare.com/client/v4/accounts/{cuenta}/ai/v1/chat/completions"
 URL_GOOGLE = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 MODELO_GOOGLE = "gemma-4-26b-a4b-it"
+# 15/12 (rama corta «eficiencia-titulos», pedido de Nico): la app usa solo el título y se guarda el hecho
+# central; el contexto y los derivados no se usan y la salida cuesta 3 veces más por token que la entrada.
 FORMATO = ('Respondé con un solo objeto JSON, sin texto antes ni después, con esta forma exacta: '
-           '{"hecho_central": "...", "contexto": ["..."], "derivados": ["..."], "titulo": "..."}')
+           '{"hecho_central": "...", "titulo": "..."}')
 
 ESQUEMA = {
     "type": "object",
@@ -80,7 +82,7 @@ def armar_pedido(prep):
     if prep["otras"]:
         partes.append("\nOTRAS NOTAS DEL TEMA (posibles derivados o notas ajenas):")
         partes += [_linea(m) for m in prep["otras"]]
-    partes.append("\nDevolvé hecho_central, contexto, derivados y titulo.")
+    partes.append("\nDevolvé hecho_central y titulo.")
     return "\n".join(partes)
 
 
