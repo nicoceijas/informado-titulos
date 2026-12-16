@@ -7,7 +7,10 @@ Reglas (pedido de Nico del 4/12):
 - Un título no se rehace mientras no cambien las notas de la historia. Cada título guarda la
   «huella» de las notas (sha1 de sus ids); si es la misma, se copia sin llamar al modelo, aunque la
   historia haya cambiado de id.
-- Si cambian las notas, se vuelve a titular. Mientras tanto queda el título anterior de esa historia.
+- Si cambian las notas, se vuelve a titular solo si llegó un hecho nuevo (titulador/novedad.py, 16/12):
+  2 notas de 2 diarios que traen algo que no estaba en las notas con que se tituló (la «foto»). Si no,
+  el título sigue valiendo. Mientras se rehace queda el título anterior de esa historia.
+- De Hoy se titulan las 12 primeras historias (TOPE_HOY), además de las de la Semana (16/12).
 - Si el control descarta el título (nombres o cifras que no están en las notas, fechas relativas…),
   la app muestra el rótulo automático. El título propuesto queda guardado para comparar.
 - Se titula por orden de importancia y con un tope de tiempo: lo que no entra queda pendiente para
@@ -32,13 +35,15 @@ from titulador.seleccionar import historia_para_titular
 
 AR = timezone(timedelta(hours=-3))
 MAX_ANTERIORES = 5
+TOPE_HOY = int(os.environ.get("TITULADOR_TOPE_HOY", "12"))   # 16/12: historias de Hoy que se titulan
 
 
 def visibles(actual):
     """Ids de las historias que se ven en la app, en orden de importancia."""
     s, h = actual.get("semana", {}), actual.get("hoy", {})
     orden = []
-    for lista in (s.get("propuestos"), h.get("historias"), s.get("propuestos_cuota"), s.get("afuera"), s.get("afuera_cuota")):
+    hoy = (h.get("historias") or [])[:TOPE_HOY] if TOPE_HOY else h.get("historias")
+    for lista in (s.get("propuestos"), hoy, s.get("propuestos_cuota"), s.get("afuera"), s.get("afuera_cuota")):
         for i in lista or []:
             if i not in orden:
                 orden.append(i)
@@ -50,11 +55,20 @@ def huella(hist):
     return hashlib.sha1(",".join(sorted(n["id"] for n in hist["notas"])).encode()).hexdigest()[:12]
 
 
-def planear(actual, anterior):
+def foto(hist):
+    """Las notas con que se tituló: id, diario, título y bajada corta (16/12, para la regla de hecho nuevo)."""
+    return [{"id": n["id"], "diario": n["diario"], "titulo": n["titulo"], "bajada": (n.get("bajada") or "")[:160]}
+            for n in hist["notas"][-40:]]
+
+
+def planear(actual, anterior, ahora=None):
     """Devuelve (titulos que siguen valiendo, pendientes en orden, historias preparadas por id)."""
+    from titulador.novedad import Idf, hay_hecho_nuevo
     temas = {t["id"]: t for t in actual["temas"]}
     historias = {h["id"]: historia_para_titular(h, temas) for h in actual["historias"]}
     previos = (anterior or {}).get("titulos", {})
+    ahora = ahora or datetime.now(timezone.utc)
+    idf = None
     por_huella = {e["huella"]: e for e in previos.values() if e.get("huella")}
     titulos, pendientes = {}, []
     for hid, hist in historias.items():
@@ -62,8 +76,17 @@ def planear(actual, anterior):
         if hu in por_huella:              # mismas notas: el mismo título, aunque la historia haya cambiado de id
             titulos[hid] = {**por_huella[hu], "rotulo_actual": hist["titulo_actual"]}
             titulos[hid].pop("desactualizado", None)
-        elif hid in previos:              # cambiaron las notas: queda el anterior hasta rehacerlo
-            titulos[hid] = {**previos[hid], "rotulo_actual": hist["titulo_actual"], "desactualizado": True}
+        elif hid in previos:              # cambiaron las notas
+            e = previos[hid]
+            if e.get("foto") and e.get("titulo") is not None:
+                if idf is None:
+                    idf = Idf([n for x in historias.values() for n in x["notas"]])
+                if not hay_hecho_nuevo(hist["notas"], e["foto"], idf, e.get("generado"), ahora,
+                                       vistos=e.get("foto_ids")):
+                    titulos[hid] = {**e, "rotulo_actual": hist["titulo_actual"]}   # sigue valiendo
+                    titulos[hid].pop("desactualizado", None)
+                    continue
+            titulos[hid] = {**e, "rotulo_actual": hist["titulo_actual"], "desactualizado": True}
     for hid in visibles(actual):
         e = titulos.get(hid)
         if not e or e.get("desactualizado"):
@@ -91,6 +114,8 @@ def titular_una(hist, modelo):
         "rotulo": hist["titulo_actual"],
         "rotulo_actual": hist["titulo_actual"],
         "huella": huella(hist),
+        "foto": foto(hist),
+        "foto_ids": [n["id"] for n in hist["notas"]],
         "n_notas": hist["n_notas"],
         "n_diarios": hist["n_diarios"],
         "seccion": hist["seccion"],
@@ -149,7 +174,7 @@ def main():
         titulos[hid] = nuevo
         generados += 1
         descartados += 0 if nuevo["control_ok"] else 1
-        registro.append({"id": hid, "temas_de": actual["generado"], **{c: v for c, v in nuevo.items() if c not in ("anteriores", "rotulo_actual")}})
+        registro.append({"id": hid, "temas_de": actual["generado"], **{c: v for c, v in nuevo.items() if c not in ("anteriores", "rotulo_actual", "foto", "foto_ids")}})
         marca = nuevo["titulo"] or f"DESCARTADO ({'; '.join(nuevo['control_motivos'])}): {nuevo['propuesto']}"
         print(f"[{k + 1}/{len(pendientes)}] {nuevo['segundos']} s · {hist['titulo_actual']} → {marca}", flush=True)
 
